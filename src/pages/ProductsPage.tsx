@@ -5,6 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, ChevronDown, ChevronUp } from "lucide-react";
 import { cn } from "@/lib/utils";
+import ManufacturingSections from "@/components/ManufacturingSections";
+import TiltCard from "@/components/motion/TiltCard";
 
 const ProductsPage = () => {
     // State to track which product's details are open. 
@@ -135,6 +137,22 @@ const ProductsPage = () => {
                                                     </motion.div>
                                                 ))}
                                             </div>
+
+                                            {product.gallery.length > 0 && (
+                                                <div className="mt-10">
+                                                    <h4 className="text-xl font-bold mb-5 flex items-center gap-3">
+                                                        <span className="w-2 h-6 bg-accent rounded-full" />
+                                                        Product Photos
+                                                    </h4>
+                                                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                                                        {product.gallery.map((src, gi) => (
+                                                            <TiltCard key={src} className="rounded-xl overflow-hidden border border-border/50 bg-background shadow-md">
+                                                                <img src={src} alt={`${product.title} ${gi + 1}`} loading="lazy" className="w-full h-64 object-cover" />
+                                                            </TiltCard>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            )}
                                         </div>
                                     </motion.div>
                                 )}
@@ -143,6 +161,8 @@ const ProductsPage = () => {
                     );
                 })}
             </section>
+
+            <ManufacturingSections />
         </div>
     );
 };

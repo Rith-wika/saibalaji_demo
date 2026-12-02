@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
 import { motion } from "framer-motion";
@@ -7,12 +8,20 @@ import { ChevronLeft, ChevronRight, Check } from "lucide-react";
 import "swiper/css";
 import "swiper/css/navigation";
 
-import distributionImage from "@/assets/distribution-system.jpg";
-import industrialImage from "@/assets/industrial.jpg";
-import civilprojectImage from "@/assets/civil-project.jpg";
-import datacenterImage from "@/assets/datacenter.jpg";
 
 const services = [
+  {
+    id: "hvac-systems",
+    title: "HVAC Systems",
+    points: [
+      "Centralized & VRF / VRV Air Conditioning Systems",
+      "Chilled Water, AHU & FCU Systems",
+      "Ventilation, Fresh Air & Exhaust Systems",
+      "Ducting with Thermal & Acoustic Insulation",
+      "Installation, Testing & Commissioning",
+    ],
+    image: "/services/hvac.jpeg",
+  },
   {
     id: "electrical-services",
     title: "Electrical Services",
@@ -24,7 +33,7 @@ const services = [
       "Earthing & Lightning Protection Systems",
       "Electrical Testing & Commissioning",
     ],
-    image: distributionImage,
+    image: "/services/electrical.jpeg",
   },
   {
     id: "plumbing-phe",
@@ -35,7 +44,7 @@ const services = [
       "STP / WTP / Rainwater harvesting",
       "Pumping systems & pressure boosting",
     ],
-    image: civilprojectImage,
+    image: "/services/plumbing.jpeg",
   },
   {
     id: "fire-fighting",
@@ -47,7 +56,7 @@ const services = [
       "Fire pump rooms & testing",
       "Statutory compliance & approvals",
     ],
-    image: industrialImage,
+    image: "/services/firefighting.jpg",
   },
   {
     id: "elv-systems",
@@ -59,29 +68,19 @@ const services = [
       "Structured Cabling",
       "Building Management Systems (BMS)",
     ],
-    image: datacenterImage,
-  },
-  {
-    id: "hvac-systems",
-    title: "HVAC Systems",
-    points: [
-      "Centralized & VRF / VRV Air Conditioning Systems",
-      "Chilled Water, AHU & FCU Systems",
-      "Ventilation, Fresh Air & Exhaust Systems",
-      "Ducting with Thermal & Acoustic Insulation",
-      "Installation, Testing & Commissioning",
-    ],
-    image: distributionImage,
+    image: "/services/elv.jpeg",
   },
 ];
 
 const ServicesCarousel = () => {
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
   return (
     <div className="relative">
-      <button className="custom-swiper-prev absolute left-1/2 -translate-x-[60px] bottom-0 z-10 p-2 rounded-full bg-white/10 backdrop-blur-sm border border-accent/20 text-accent hover:bg-accent/10 transition-colors">
+      <button aria-label="Previous" className={`custom-swiper-prev ${atStart ? "pointer-events-none opacity-0" : ""} absolute left-1/2 -translate-x-[60px] bottom-0 z-10 p-2 rounded-full bg-white/10 backdrop-blur-sm border border-accent/20 text-accent hover:bg-accent/10 transition-all`}>
         <ChevronLeft className="w-6 h-6" />
       </button>
-      <button className="custom-swiper-next absolute left-1/2 translate-x-[12px] bottom-0 z-10 p-2 rounded-full bg-white/10 backdrop-blur-sm border border-accent/20 text-accent hover:bg-accent/10 transition-colors">
+      <button aria-label="Next" className={`custom-swiper-next ${atEnd ? "pointer-events-none opacity-0" : ""} absolute left-1/2 translate-x-[12px] bottom-0 z-10 p-2 rounded-full bg-white/10 backdrop-blur-sm border border-accent/20 text-accent hover:bg-accent/10 transition-all`}>
         <ChevronRight className="w-6 h-6" />
       </button>
       <Swiper
@@ -97,6 +96,9 @@ const ServicesCarousel = () => {
           640: { slidesPerView: 2 },
           1024: { slidesPerView: 3 }
         }}
+        onSwiper={(sw) => { setAtStart(sw.isBeginning); setAtEnd(sw.isEnd); }}
+        onSlideChange={(sw) => { setAtStart(sw.isBeginning); setAtEnd(sw.isEnd); }}
+        onResize={(sw) => { setAtStart(sw.isBeginning); setAtEnd(sw.isEnd); }}
         className="pb-16 relative"
       >
         {services.map((service, index) => (

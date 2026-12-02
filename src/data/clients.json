@@ -1,8 +1,58 @@
 [
   {
+    "name": "Prestige Group",
+    "logo": "/clients/Prestige Group.jpeg",
+    "description": "Property Development"
+  },
+  {
+    "name": "Godrej Properties",
+    "logo": "/clients/Godrej Properties.jfif",
+    "description": "Real Estate Development"
+  },
+  {
     "name": "Aparna Constructions",
     "logo": "/clients/Aparna Logo.png",
     "description": "Real Estate Development"
+  },
+  {
+    "name": "Embassy Group",
+    "logo": "/clients/Embassy_Group_Logo.png",
+    "description": "Commercial Real Estate"
+  },
+  {
+    "name": "Brigade Group",
+    "logo": "/clients/Brigade_Group_Logo.jpeg",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "My Home Group",
+    "logo": "/clients/Myhome Logo.jpg",
+    "description": "Real Estate & Construction"
+  },
+  {
+    "name": "Honor Homes",
+    "logo": "/clients/Honor Homes.jpg",
+    "description": "Housing & Development"
+  },
+  {
+    "name": "NSL Group",
+    "logo": "/clients/NSL group logo.jpg",
+    "description": "Power, Infrastructure, Textiles"
+  },
+  {
+    "name": "SAS Infra",
+    "logo": "/clients/SAS-Infra logo.png",
+    "description": "Infrastructure Projects"
+  },
+  {
+    "name": "Tata Housing",
+    "logo": "/clients/TATA Housing.png",
+    "description": "Residential Property Development"
+  },
+  {
+    "name": "Kapil Group",
+    "logo": "/clients/Kapil Group.png",
+    "description": "Diversified Business Conglomerate"
   },
   {
     "name": "Aurobindo Pharma",
@@ -20,11 +70,6 @@
     "description": "Infrastructure Development"
   },
   {
-    "name": "Brigade Group",
-    "logo": "/clients/Brigade_Group_Logo.jpeg",
-    "description": "Real Estate Developers"
-  },
-  {
     "name": "Chidrupi Towers",
     "logo": "/clients/Chidrupi Towers.png",
     "description": "Residential Project"
@@ -35,38 +80,13 @@
     "description": "Healthcare & Diagnostics"
   },
   {
-    "name": "Embassy Group",
-    "logo": "/clients/Embassy_Group_Logo.png",
-    "description": "Commercial Real Estate"
-  },
-  {
-    "name": "Godrej Properties",
-    "logo": "/clients/Godrej Properties.jfif",
-    "description": "Real Estate Development"
-  },
-  {
     "name": "Hiranandani Group",
     "logo": "/clients/Hiranandani Group Logo.jpeg",
     "description": "Real Estate Developers"
   },
   {
-    "name": "Honor Homes",
-    "logo": "/clients/Honor Homes.jpg",
-    "description": "Housing & Development"
-  },
-  {
-    "name": "Kapil Group",
-    "logo": "/clients/Kapil Group.png",
-    "description": "Diversified Business Conglomerate"
-  },
-  {
-    "name": "Kessaku (Phoenix)",
-    "logo": "/clients/Kassaku Logo.png",
-    "description": "Luxury Residential"
-  },
-  {
     "name": "Kessaku Palladium",
-    "logo": "/clients/Kassaku Palldium Logo.jpg",
+    "logo": "/clients/Kessaku.png",
     "description": "Luxury Apartments"
   },
   {
@@ -90,16 +110,6 @@
     "description": "Real Estate & Infrastructure"
   },
   {
-    "name": "My Home Group",
-    "logo": "/clients/Myhome Logo.jpg",
-    "description": "Real Estate & Construction"
-  },
-  {
-    "name": "NSL Group",
-    "logo": "/clients/NSL group logo.jpg",
-    "description": "Power, Infrastructure, Textiles"
-  },
-  {
     "name": "Pooja Crafted Homes",
     "logo": "/clients/Pooja Crafted Homes Logo.jpg",
     "description": "Residential Construction"
@@ -110,24 +120,9 @@
     "description": "Real Estate Developers"
   },
   {
-    "name": "Prestige Group",
-    "logo": "/clients/Prestige Group.jpeg",
-    "description": "Property Development"
-  },
-  {
-    "name": "SAS Infra",
-    "logo": "/clients/SAS-Infra logo.png",
-    "description": "Infrastructure Projects"
-  },
-  {
     "name": "Shapoorji Pallonji",
     "logo": "/clients/Shapurji Pallonji Logo.png",
     "description": "Engineering & Construction"
-  },
-  {
-    "name": "Tata Housing",
-    "logo": "/clients/TATA Housing.png",
-    "description": "Residential Property Development"
   },
   {
     "name": "TIFR",

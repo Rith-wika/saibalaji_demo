@@ -15,6 +15,7 @@ import clientlistImage from "@/assets/client-list.jpg";
 // Import the clientData from your separate file
 // (Adjust the path if you named your file or folder differently)
 import clientsData from "@/data/clients.json";
+import RegistrationPanel from "@/components/RegistrationPanel";
 
 // --- REGISTRATION DATA ---
 const registrationDetails = [
@@ -183,46 +184,8 @@ const ClientList = () => {
         </div>
       </section>
 
-      {/* --- NEW SECTION: Registration Details --- */}
-      <section className="py-16 md:py-24 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-4xl">
-          <motion.div
-            variants={fadeIn}
-            initial="initial"
-            whileInView="whileInView"
-            className="text-center mb-12"
-          >
-            <FileText className="w-12 h-12 text-accent mx-auto mb-4" />
-            <h2 className="text-3xl md:text-4xl font-bold">
-              Company Registration Details
-            </h2>
-          </motion.div>
-
-          <motion.div
-            variants={staggerContainer}
-            initial="initial"
-            whileInView="whileInView"
-            className="bg-white rounded-lg shadow-xl overflow-hidden border"
-          >
-            <ul className="divide-y divide-gray-200">
-              {registrationDetails.map((item) => (
-                <motion.li
-                  key={item.title}
-                  variants={fadeIn}
-                  className="px-6 py-5 grid grid-cols-1 md:grid-cols-3 gap-2"
-                >
-                  <span className="text-sm font-semibold text-accent">
-                    {item.title}
-                  </span>
-                  <span className="md:col-span-2 text-gray-700 font-mono text-sm">
-                    {item.value}
-                  </span>
-                </motion.li>
-              ))}
-            </ul>
-          </motion.div>
-        </div>
-      </section>
+      {/* --- Registration Details --- */}
+      <RegistrationPanel items={registrationDetails} />
 
       {/* --- MODAL for Client Details --- */}
       <AnimatePresence>

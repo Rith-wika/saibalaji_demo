@@ -1,0 +1,248 @@
+{
+  "intro": {
+    "eyebrow": "Sai Balaji Power Controls LLP",
+    "title": "Designed, Fabricated and Tested Under One Roof",
+    "text": "An ISO 9001:2015 certified manufacturer of Low Voltage electrical switchboards, bus ducts and cable management systems. Every stage, from cutting and bending of sheet steel through coating, busbar fabrication, assembly, wiring and testing, is carried out in-house, giving full control over quality and delivery time.",
+    "motto": "Our Panels, Your Trust"
+  },
+  "typeTested": {
+    "title": "Type-Tested Switchboard Design",
+    "text": "The LV switchboard design has been tested and approved by the Central Power Research Institute (CPRI) as per IEC 61439, the international standard for low-voltage switchgear and control gear assemblies.",
+    "highlights": [
+      {
+        "value": "70 kA",
+        "label": "Short-circuit withstand",
+        "note": "Tested at CPRI"
+      },
+      {
+        "value": "5000 A",
+        "label": "Current rating",
+        "note": "6300 A on request"
+      },
+      {
+        "value": "IP65",
+        "label": "Degree of protection",
+        "note": "Multiple IP ratings up to IP65"
+      },
+      {
+        "value": "Form 2b / 3b / 4b",
+        "label": "Forms of separation",
+        "note": "Single-front or double-front"
+      }
+    ],
+    "parameters": [
+      {
+        "parameter": "Short-circuit withstand",
+        "value": "70 kA (tested at CPRI)"
+      },
+      {
+        "parameter": "Current rating",
+        "value": "Up to 5000 A; 6300 A on request"
+      },
+      {
+        "parameter": "Degree of protection",
+        "value": "Multiple IP ratings up to IP65"
+      },
+      {
+        "parameter": "Temperature rise",
+        "value": "Tested as per IEC 61439"
+      },
+      {
+        "parameter": "Forms of separation",
+        "value": "Form 2b, 3b or 4b"
+      },
+      {
+        "parameter": "Construction",
+        "value": "Fully integrated bolted framework; modular, scalable; single-front or double-front"
+      },
+      {
+        "parameter": "Incoming provision",
+        "value": "Power cables or bus duct"
+      }
+    ]
+  },
+  "panelProcess": {
+    "title": "How Our LV Panel Boards Are Made",
+    "text": "A 14-stage process with inspection built in at every step.",
+    "stages": [
+      {
+        "stage": "Design & Engineering",
+        "activity": "Study of client SLD and specifications; preparation of electrical schematic, general arrangement (GA), busbar sizing and wiring drawings; submission for client approval.",
+        "machinery": "CAD design; IEC 61439 type-tested design"
+      },
+      {
+        "stage": "Procurement & Inward Inspection",
+        "activity": "Purchase of CRCA / GI sheets, copper / aluminium busbars, branded switchgear, wires and accessories from approved vendors. Three-stage inspection: at vendor premises or test certificate, physical inspection on receipt, and functional or measurement test at the factory.",
+        "machinery": "Vendor approval & inspection system"
+      },
+      {
+        "stage": "Sheet Metal Cutting",
+        "activity": "Sheets are sheared to size as per the cutting list generated from the GA drawings.",
+        "machinery": "NC control hydraulic shearing machine"
+      },
+      {
+        "stage": "Punching & Cut-outs",
+        "activity": "Openings for meters, switches, indication lamps, ventilation louvres and gland plates are punched.",
+        "machinery": "Punching tools"
+      },
+      {
+        "stage": "CNC Bending",
+        "activity": "Cut sheets are bent into frames, doors, covers and partitions to precise dimensions.",
+        "machinery": "100 T 7-axis CNC hydraulic press brake"
+      },
+      {
+        "stage": "Pre-treatment & Powder Coating",
+        "activity": "Components are cleaned and pre-treated to remove oil and rust, then electrostatically powder coated and oven cured for a durable, corrosion-resistant finish.",
+        "machinery": "Powder coating plant"
+      },
+      {
+        "stage": "Busbar Processing",
+        "activity": "Copper / aluminium busbars are cut, punched and bent to the approved layout and insulated with heat-shrink sleeves.",
+        "machinery": "CNC servo 3-in-1 busbar processing machine"
+      },
+      {
+        "stage": "Frame & Enclosure Assembly",
+        "activity": "Coated parts are assembled into a bolted framework with compartmentalisation as per Form 2b, 3b or 4b; single-front or double-front construction.",
+        "machinery": "Assembly fixtures, torque tools"
+      },
+      {
+        "stage": "Busbar & Switchgear Mounting",
+        "activity": "Main and distribution busbars, supports, ACBs, MCCBs, contactors, relays, CTs and meters are mounted.",
+        "machinery": "Torque-controlled tightening"
+      },
+      {
+        "stage": "Power & Control Wiring",
+        "activity": "Power and control wiring is carried out with lugs, ferrules and cable dressing as per approved wiring drawings.",
+        "machinery": "Crimping tools, ferruling"
+      },
+      {
+        "stage": "Stage & Final Inspection",
+        "activity": "Each vertical is inspected for visual and wiring correctness; the complete panel is then inspected before testing.",
+        "machinery": "QA checklists"
+      },
+      {
+        "stage": "Routine Testing",
+        "activity": "High-voltage (dielectric) test, insulation resistance, continuity and functional / operational test of every panel before dispatch.",
+        "machinery": "Testing instruments"
+      },
+      {
+        "stage": "Packing & Dispatch",
+        "activity": "Panels are wrapped and packed to prevent transit damage along with test reports and certificates.",
+        "machinery": "Packing section"
+      },
+      {
+        "stage": "Installation & Commissioning",
+        "activity": "Site assessment, installation, commissioning, client staff training and warranty support.",
+        "machinery": "Service engineers"
+      }
+    ]
+  },
+  "trayProcess": {
+    "title": "How Cable Trays & Raceways Are Made",
+    "stages": [
+      {
+        "stage": "Raw Material",
+        "detail": "MS / pre-galvanised sheet, inward inspection"
+      },
+      {
+        "stage": "Shearing to Size",
+        "detail": "NC hydraulic shearing machine"
+      },
+      {
+        "stage": "Perforation",
+        "detail": "Perforation machine, punching width up to 1200 mm"
+      },
+      {
+        "stage": "Bending / Forming",
+        "detail": "CNC hydraulic press brake"
+      },
+      {
+        "stage": "Finishing",
+        "detail": "Pre-galvanised / hot-dip galvanised / powder coated"
+      },
+      {
+        "stage": "Inspection, Packing & Dispatch",
+        "detail": "Checked and packed before dispatch"
+      }
+    ]
+  },
+  "machinery": {
+    "title": "Plant & Machinery",
+    "items": [
+      {
+        "name": "Laser Machine",
+        "use": "Accurate laser cutting of CRCA / GI sheets for enclosures and cable trays.",
+        "image": "/Products/machine-laser.webp",
+        "icon": "zap"
+      },
+      {
+        "name": "100 Ton 7-Axis CNC Hydraulic Press Brake",
+        "use": "Precision multi-axis bending of panel frames, doors, covers and tray sections.",
+        "image": "/Products/machine-pressbrake.webp",
+        "icon": "layers"
+      }
+    ],
+    "factory": [
+      {
+        "image": "/Products/factory-hall.webp",
+        "caption": "Factory floor"
+      },
+      {
+        "image": "/Products/factory-frames.webp",
+        "caption": "Fabricated panel frames"
+      },
+      {
+        "image": "/Products/factory-entrance.webp",
+        "caption": "Factory entrance"
+      },
+      {
+        "image": "/Products/factory-machines.webp",
+        "caption": "Sheet-metal machinery"
+      }
+    ]
+  },
+  "quality": {
+    "title": "Quality Systems & Standards",
+    "standards": [
+      "ISO 9001:2015 certified quality management system",
+      "IEC 61439: design and testing of LV switchboards, with testing at NABL-accredited laboratories",
+      "IS 1079:1973 and IS 513:1994: steel sheet standards for cable trays",
+      "Three-stage inspection of all inward materials and all outbound panels",
+      "Vendor inspection and vendor approval system; use of branded switchgear and raw materials",
+      "Continuous training programmes for the production and quality team"
+    ],
+    "incoming": [
+      "At the vendor's premises or through test certificates",
+      "Physical inspection on arrival",
+      "Functional or measurement test at the factory"
+    ],
+    "outgoing": [
+      "Each vertical section checked for visual finish and wiring",
+      "Complete panel inspected",
+      "Every panel functionally tested before dispatch"
+    ]
+  },
+  "photos": {
+    "panels": [
+      "/Products/panels-lineup.webp",
+      "/Products/panel-internals.webp",
+      "/Products/panel-framework.webp",
+      "/Products/panel-front.webp",
+      "/Products/panel-metering.webp",
+      "/Products/panel-packed.webp",
+      "/Products/panel-dispatch.webp"
+    ],
+    "trays": [
+      "/Products/tray-tee.webp",
+      "/Products/tray-bends.webp",
+      "/Products/tray-elbow.webp"
+    ]
+  },
+  "clients": [
+    "Prestige Constructions",
+    "Godrej Properties",
+    "Chidrupi",
+    "Ginger Hotel",
+    "Purvankara"
+  ]
+}

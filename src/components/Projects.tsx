@@ -7,6 +7,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import TiltCard from "@/components/motion/TiltCard";
 import { Input } from "@/components/ui/input";
 import { MapPin, Zap, CheckCircle, Search, X } from "lucide-react";
 import projectImage from "@/assets/projects.jpg";
@@ -115,6 +116,7 @@ const Projects = () => {
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.6, delay: index * 0.1 }}
     >
+      <TiltCard className="rounded-lg">
       <Card className="group overflow-hidden hover:shadow-large transition-smooth border-border/50 h-full flex flex-col">
         <div className="relative h-64 overflow-hidden">
           <img
@@ -148,12 +150,15 @@ const Projects = () => {
               <MapPin className="w-4 h-4 text-accent" />
               <span>{project.location}</span>
             </div>
-            <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-              <span className="font-semibold text-accent">{project.sft}</span>
-            </div>
+            {project.sft && (
+              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
+                <span className="font-semibold text-accent">{project.sft}</span>
+              </div>
+            )}
           </div>
         </CardContent>
       </Card>
+      </TiltCard>
     </motion.div>
   );
 

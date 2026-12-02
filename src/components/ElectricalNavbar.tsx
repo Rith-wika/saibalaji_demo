@@ -47,6 +47,14 @@ function SplitChars({ text }: { text: string }) {
 
 const ElectricalNavbar: React.FC = () => {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   // Removed isScrolled state as navbar is now always white
 
   // New state for Mobile About Us toggle
@@ -59,6 +67,17 @@ const ElectricalNavbar: React.FC = () => {
   const [rightWidth, setRightWidth] = useState(0);
 
   const navRef = React.useRef<HTMLElement | null>(null);
+
+  // Publish the navbar height so the page can start exactly below it and size the hero to fit the screen.
+  useEffect(() => {
+    const el = navRef.current;
+    if (!el) return;
+    const set = () => document.documentElement.style.setProperty("--nav-h", `${el.offsetHeight}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const location = useLocation();
 
   const isActive = (path: string) => location.pathname === path;
@@ -85,18 +104,18 @@ const ElectricalNavbar: React.FC = () => {
   return (
     <nav
       ref={navRef}
-      className="fixed top-0 left-0 right-0 z-50 transition-smooth bg-white shadow-medium font-sans"
+      className={`fixed top-0 left-0 right-0 z-50 font-sans transition-all duration-300 ${scrolled ? "bg-white/95 backdrop-blur-md shadow-lg" : "bg-white shadow-medium"}`}
     >
       {/* Main Container: Logo on Left, Content on Right */}
       <div className="flex">
         {/* LEFT: Full-height Logo */}
         <div className="flex-shrink-0 border-r border-gray-100/50">
           <Link to="/" className="block h-full">
-            <div className="h-full px-4 md:px-6 flex items-center justify-center">
+            <div className="h-full px-3 md:px-4 flex items-center justify-center">
               <img
                 src="/logo-sai.png"
                 alt="SAI BALAJI Logo"
-                className="h-[100px] md:h-[110px] lg:h-[140px] w-auto object-contain"
+                className={`w-auto object-contain transition-all duration-300 ${scrolled ? "h-[40px] md:h-[48px] lg:h-[56px]" : "h-[48px] md:h-[60px] lg:h-[72px]"}`}
               />
             </div>
           </Link>
@@ -105,16 +124,21 @@ const ElectricalNavbar: React.FC = () => {
         {/* RIGHT: Two-row content */}
         <div className="flex-1 min-w-0 flex flex-col">
           {/* TOP ROW: Company Logos & Certifications */}
-          <div className="px-2 md:px-0 py-2 flex flex-col-reverse md:flex-row justify-between items-end md:items-center border-b border-gray-100/50 gap-2 md:gap-0">
+          <div className="px-2 md:px-0 py-0.5 flex flex-col-reverse md:flex-row justify-between items-end md:items-center border-b border-gray-100/50 gap-2 md:gap-0">
             {/* Left: Additional Company Logos */}
             <div className="flex items-center gap-2 md:gap-3">
+              <Link to="/" className="hidden lg:flex items-center">
+                <div className="h-9 md:h-11 flex items-center justify-center">
+                  <img src="/logo-sai-infra.png" alt="SAI BALAJI Infra (India) Private Limited" className="h-full w-auto object-contain" />
+                </div>
+              </Link>
               <Link to="/group-companies/mep-llp" className="flex items-center">
-                <div className="h-10 md:h-16 flex items-center justify-center">
+                <div className="h-8 md:h-11 flex items-center justify-center">
                   <img src="/MLP.jpeg" alt="SAI BALAJI MEP LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>
               <Link to="/group-companies/power-control-llp" className="flex items-center">
-                <div className="h-10 md:h-16 flex items-center justify-center">
+                <div className="h-8 md:h-11 flex items-center justify-center">
                   <img src="/LLP.jpeg" alt="SAI BALAJI Power Control LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>
@@ -122,7 +146,7 @@ const ElectricalNavbar: React.FC = () => {
 
             {/* Right: Certifications & Mobile Toggle */}
             <div className="flex items-center gap-1 md:gap-3 xl:gap-6">
-              <div className="flex items-center gap-1.5 md:gap-3 px-1.5 py-1 md:px-3 md:py-1.5 bg-secondary/5 rounded-lg border border-secondary/10 hover:bg-secondary/10 transition-colors cursor-default group">
+              <div className="flex items-center gap-1.5 md:gap-3 px-1.5 py-1 md:px-3 md:py-0.5 bg-secondary/5 rounded-lg border border-secondary/10 hover:bg-secondary/10 transition-colors cursor-default group">
                 <div className="bg-white p-1 md:p-1.5 rounded-full shadow-sm group-hover:scale-110 transition-transform">
                   <ShieldCheck className="w-4 h-4 md:w-6 md:h-6 text-accent" />
                 </div>
@@ -131,7 +155,7 @@ const ElectricalNavbar: React.FC = () => {
                   <span className="hidden lg:block text-[10px] text-muted-foreground font-semibold uppercase tracking-wider">Certified Company</span>
                 </div>
               </div>
-              <div className="flex items-center gap-1.5 md:gap-3 px-1.5 py-1 md:px-3 md:py-1.5 bg-secondary/5 rounded-lg border border-secondary/10 hover:bg-secondary/10 transition-colors cursor-default group">
+              <div className="flex items-center gap-1.5 md:gap-3 px-1.5 py-1 md:px-3 md:py-0.5 bg-secondary/5 rounded-lg border border-secondary/10 hover:bg-secondary/10 transition-colors cursor-default group">
                 <div className="bg-white p-1 md:p-1.5 rounded-full shadow-sm group-hover:scale-110 transition-transform">
                   <Award className="w-4 h-4 md:w-6 md:h-6 text-accent" />
                 </div>
@@ -190,7 +214,7 @@ const ElectricalNavbar: React.FC = () => {
               </div>
 
               {/* Nav Items Container */}
-              <div className="flex flex-wrap items-center justify-between gap-1 py-2 relative z-20">
+              <div className="flex flex-wrap items-center justify-between gap-1 py-0 relative z-20">
                 {navItems.map((item) => {
                   const active = isActive(item.path);
 
@@ -203,7 +227,7 @@ const ElectricalNavbar: React.FC = () => {
                           to={item.path}
                           onMouseEnter={(e) => handleMouseEnter(e)}
                           onMouseLeave={handleMouseLeave}
-                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-2 rounded-md transition-colors ${isAboutActive
+                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${isAboutActive
                             ? 'text-accent bg-accent/10 hover:bg-accent/20'
                             : hoverActive
                               ? 'text-black hover:bg-secondary/50'
@@ -247,7 +271,7 @@ const ElectricalNavbar: React.FC = () => {
                           to={item.path}
                           onMouseEnter={(e) => handleMouseEnter(e)}
                           onMouseLeave={handleMouseLeave}
-                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-2 rounded-md transition-colors ${isGroupActive
+                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${isGroupActive
                             ? 'text-accent bg-accent/10 hover:bg-accent/20'
                             : hoverActive
                               ? 'text-black hover:bg-secondary/50'
@@ -288,7 +312,7 @@ const ElectricalNavbar: React.FC = () => {
                       to={item.path}
                       onMouseEnter={(e) => handleMouseEnter(e)}
                       onMouseLeave={handleMouseLeave}
-                      className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-2 rounded-md transition-colors ${active
+                      className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${active
                         ? 'text-accent bg-accent/10 hover:bg-accent/20'
                         : hoverActive
                           ? 'text-black hover:bg-secondary/50'

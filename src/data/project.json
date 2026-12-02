@@ -1,97 +1,27 @@
 {
   "ongoingProjects": [
     {
-      "title": "Kapil Group Business Park- WTP",
+      "title": "IB Panvel Phase -II by Embassy Group",
+      "location": "Mumbai",
+      "Scope of Work": "PHE,FF & Electrical Works.",
+      "image": "/Completed Project/One IB Thane.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "15,00,000 SFT",
+      "services": [
+        "Electrical",
+        "Fire Fighting Systems",
+        "Plumbing & Public Health Engineering"
+      ]
+    },
+    {
+      "title": "R-One Diamond",
       "location": "Hyderabad",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/kapil-business-park- HYD.jpeg",
-      "type": "Commercial",
-      "category": "Commercial",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/SAS Diamond- HYD.jpg",
+      "type": "Residential",
+      "category": "Residential",
       "sft": "20,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Birla Trimaya",
-      "location": "Bengaluru",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/Birla-Trimaya-Phase-2.jpeg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "39,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Prestige City",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/Prestige City- Bengaluru.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "1,00,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "NSL East County Phase-II",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/Completed Project/NSL East county.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "10,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Godrej Ascend",
-      "location": "Mumbai",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/Godrej-Ascend_-Mumbai.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "12,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Purvankara Clermont",
-      "location": "Mumbai",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/Puravankara Clermont, Mumbai.jfif",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "5,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "The Line by Terminus Group",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/The Line project.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "18,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Honer Signatis",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical works.",
-      "image": "/ONgoing project- Diary/Honer Signatis.png",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "3,25,56,630 SFT",
       "services": [
         "Electrical"
       ]
@@ -109,91 +39,30 @@
       ]
     },
     {
-      "title": "Myhome Avali",
+      "title": "Aparna Zicon",
       "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/ONgoing project- Diary/myHome Avali-Hyderabad.jpg",
+      "Scope of Work": "Internal Electrical Works .",
+      "image": "/ONgoing project- Diary/Aparna Zicon.jpeg",
       "type": "Residential",
       "category": "Residential",
-      "sft": "6,50,000 SFT",
+      "sft": "13,00,000 SFT",
       "services": [
         "Electrical"
       ]
     },
     {
-      "title": "R-One Diamond",
+      "title": "Vasavi Water Front",
       "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/ONgoing project- Diary/SAS Diamond- HYD.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "20,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "IB Panvel Phase -II by Embassy Group",
-      "location": "Mumbai",
-      "Scope of Work": "PHE+FF+Electrical Works.",
-      "image": "/Completed Project/One IB Thane.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "15,00,000 SFT",
+      "Scope of Work": "MEP Works.",
+      "image": "/ONgoing project- Diary/Vasavi Water Front.jpeg",
+      "type": "Commercial",
+      "category": "Commercial",
+      "sft": "14,00,000 SFT",
       "services": [
         "Electrical",
+        "Plumbing & Public Health Engineering",
         "Fire Fighting Systems",
-        "Plumbing & Public Health Engineering"
-      ]
-    },
-    {
-      "title": "Prestige Siesta",
-      "location": "Mumbai",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Prestige Siesta, Mumbai.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "13,66,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Prestige Bellanza",
-      "location": "Mumbai",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/ONgoing project- Diary/Prestige Bellanza.webp",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "11,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Chidrupi Towers",
-      "location": "Hyderabad",
-      "Scope of Work": "Electrical,Fire Fighting,PHE.",
-      "image": "/ONgoing project- Diary/chidrupi_towers.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "4,00,000 SFT",
-      "services": [
-        "Electrical",
-        "Fire Fighting Systems",
-        "Plumbing & Public Health Engineering"
-      ]
-    },
-    {
-      "title": "Vasavi Aananda Nilayam",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/ONgoing project- Diary/vasavi-anandanilayam.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "20,00,000 SFT",
-      "services": [
-        "Electrical"
+        "HVAC"
       ]
     },
     {
@@ -209,49 +78,13 @@
       ]
     },
     {
-      "title": "Prestige Jasdan Classic",
-      "location": "Mumbai",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Prestige Jasdaan Classic.jfif",
+      "title": "Purvankara Park Hills",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/ONgoing project- Diary/Purvankara Park Hills.jfif",
       "type": "Residential",
       "category": "Residential",
-      "sft": "8,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Aparna Synergy",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/ONgoing project- Diary/Aparna Synergy-hyderabad.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "7,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Aparna Zicon",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works .",
-      "image": "/ONgoing project- Diary/Aparna Zicon.jpeg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "13,00,000 SFT",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Godrej Horizon",
-      "location": "Mumbai",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Godrej Horizon- Mumbai.jpg",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "5,00,000 SFT",
+      "sft": "18,00,000 SFT",
       "services": [
         "Electrical"
       ]
@@ -259,7 +92,7 @@
     {
       "title": "Godrej Woodsville",
       "location": "Pune",
-      "Scope of Work": "SITC of Internal & External Electrical Works.",
+      "Scope of Work": "Internal & External Electrical Works.",
       "image": "/ONgoing project- Diary/Godrej Woodsville.jpg",
       "type": "Residential",
       "category": "Residential",
@@ -281,25 +114,87 @@
       ]
     },
     {
-      "title": "Idea Shobhanath",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Idea Shobhanath.jpg",
+      "title": "Adrash Park Height Phase -1",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal Electrical Works & LT Works.",
+      "image": "/ONgoing project- Diary/Aadrash Park Heights- II.jpeg",
       "type": "Residential",
       "category": "Residential",
-      "sft": "9,00,000 SFT",
+      "sft": "32,00,000 SFT",
       "services": [
         "Electrical"
       ]
     },
     {
-      "title": "Purvankara Park Hills",
-      "location": "Bengaluru",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Purvankara Park Hills.jfif",
+      "title": "Chidrupi Towers",
+      "location": "Hyderabad",
+      "Scope of Work": "Electrical,Fire Fighting,PHE Works.",
+      "image": "/ONgoing project- Diary/chidrupi_towers.jpg",
       "type": "Residential",
       "category": "Residential",
-      "sft": "18,00,000 SFT",
+      "sft": "4,00,000 SFT",
+      "services": [
+        "Electrical",
+        "Fire Fighting Systems",
+        "Plumbing & Public Health Engineering"
+      ]
+    },
+    {
+      "title": "Purvankara Clermont",
+      "location": "Mumbai",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/ONgoing project- Diary/Puravankara Clermont, Mumbai.jfif",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "5,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Godrej Horizon",
+      "location": "Mumbai",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/ONgoing project- Diary/Godrej Horizon- Mumbai.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "5,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Prestige Jasdan Classic",
+      "location": "Mumbai",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/ONgoing project- Diary/Prestige Jasdaan Classic.jfif",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "8,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Myhome Avali",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/myHome Avali-Hyderabad.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "6,50,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "NSL East County Phase-II",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/Completed Project/NSL East county.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "10,00,000 SFT",
       "services": [
         "Electrical"
       ]
@@ -315,6 +210,66 @@
       "services": [
         "Electrical"
       ]
+    },
+    {
+      "title": "Honer Signatis",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/ONgoing project- Diary/Honer Signatis.png",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "17,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Aparna Synergy",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/Aparna Synergy-hyderabad.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "7,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Godrej Ascend",
+      "location": "Mumbai",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/ONgoing project- Diary/Godrej-Ascend_-Mumbai.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "12,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Prestige Bellanza",
+      "location": "Mumbai",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/Prestige Bellanza.webp",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "11,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Purva Zenium Phase-II",
+      "location": "Bengaluru",
+      "Scope of Work": "Electrical Works.",
+      "image": "/ONgoing project- Diary/Purva Zenium Phase II.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "7,00,000 SFT"
     },
     {
       "title": "Godrej Woodscape",
@@ -341,13 +296,160 @@
       ]
     },
     {
-      "title": "Adrash Park Height Phase -1",
-      "location": "Bengaluru",
-      "Scope of Work": "Internal Electrical Works & LT Works.",
-      "image": "/ONgoing project- Diary/Aadrash Park Heights- II.jpeg",
+      "title": "The Line by Terminus Group",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/ONgoing project- Diary/The Line project.jpg",
       "type": "Residential",
       "category": "Residential",
-      "sft": "32,03,959 SFT",
+      "sft": "24,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Kapil Group Business Park- WTP",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/ONgoing project- Diary/kapil-business-park- HYD.jpeg",
+      "type": "Commercial",
+      "category": "Commercial",
+      "sft": "20,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Prestige Park Grove",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal & External Electrical Works.",
+      "image": "/ONgoing project- Diary/Prestige Park Grove.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "30,00,000 SFT"
+    },
+    {
+      "title": "Prestige City",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical works.",
+      "image": "/ONgoing project- Diary/Prestige City- Bengaluru.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "67,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Birla Trimaya",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal & External Electrical Works.",
+      "image": "/ONgoing project- Diary/Birla-Trimaya-Phase-2.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "25,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Godrej MSR",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/Godrej MSR.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "56,00,000 SFT"
+    },
+    {
+      "title": "Disha Harmony",
+      "location": "Bengaluru",
+      "Scope of Work": "Electrical Works.",
+      "image": "/ONgoing project- Diary/Disha Harmony.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "4,00,000 SFT"
+    },
+    {
+      "title": "CtrlS Datacenters Project",
+      "location": "Hyderabad",
+      "Scope of Work": "MEP Works.",
+      "image": "/ONgoing project- Diary/Ctrl'S Datacenter.jpeg",
+      "type": "Datacenter",
+      "category": "Datacenter",
+      "services": [
+        "Electrical",
+        "Plumbing & Public Health Engineering",
+        "Fire Fighting Systems",
+        "HVAC"
+      ],
+      "sft": "16,00,000 SFT"
+    },
+    {
+      "title": "Godrej Aqua Retreat",
+      "location": "Pune",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/Godrej Aqua Retreat.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "21,00,000 SFT"
+    },
+    {
+      "title": "Disha Pursuit Of The Elements",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/Disha Pursuit Of The Elements.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "sft": "20,00,000 SFT"
+    },
+    {
+      "title": "Prestige Siesta",
+      "location": "Mumbai",
+      "Scope of Work": "Internal and External Electrical works.",
+      "image": "/ONgoing project- Diary/Prestige Siesta, Mumbai.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "13,66,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Vasavi Aananda Nilayam",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/ONgoing project- Diary/vasavi-anandanilayam.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "20,00,000 SFT",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Idea Shobhanath",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal and External Electrical works.",
+      "image": "/ONgoing project- Diary/Idea Shobhanath.jpg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "9,00,000 SFT",
       "services": [
         "Electrical"
       ]
@@ -355,17 +457,179 @@
   ],
   "completedProjects": [
     {
-      "title": "Ginger Hotel",
+      "title": "BSCPL Bollineni Bion",
       "location": "Hyderabad",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/ONgoing project- Diary/Ginger Hotel.jpeg",
-      "type": "Hotel",
-      "category": "Hotel",
-      "sft": "1,00,000 SFT",
+      "Scope of Work": "33/11 KV Substation , Internal & External Electrical Works .",
+      "image": "/Completed Project/bscpl_bollineni_bion_.png",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "15,00,000 SFT",
       "contractType": "MEP CONTRACTS",
       "services": [
         "Electrical"
       ]
+    },
+    {
+      "title": "Myhome Bhooja",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/Completed Project/myhomebooja.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "11,00,000 SFT",
+      "contractType": "MEP CONTRACTS",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Indiabulls Sierra",
+      "location": "Vizag",
+      "Scope of Work": "PHE, FF & Electrical.",
+      "image": "/Completed Project/indiabullsierra.webp",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "8,00,000 SFT",
+      "contractType": "MEP CONTRACTS",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "One Indiabulls Thane",
+      "location": "Mumbai",
+      "Scope of Work": "PHE & FF Works .",
+      "image": "/Completed Project/One Indiabulls Thane.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Plumbing & Public Health Engineering",
+        "Fire Fighting Systems"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "6,00,000 SFT"
+    },
+    {
+      "title": "One09 Commercial",
+      "location": "Gurugram",
+      "Scope of Work": "PHE,FF & HVAC Works.",
+      "image": "/Completed Project/Indiabulls One09 Commercial Gurugram.jpeg",
+      "type": "Commercial",
+      "category": "Commercial",
+      "services": [
+        "Plumbing & Public Health Engineering",
+        "Fire Fighting Systems",
+        "HVAC"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "11,50,000 SFT"
+    },
+    {
+      "title": "Pooja Magic Breeze",
+      "location": "Hyderabad",
+      "Scope of Work": "Electrical, Fire Fighting & PHE Works.",
+      "image": "/Completed Project/Pooja Magic Breeze.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical",
+        "Fire Fighting Systems",
+        "Plumbing & Public Health Engineering"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "5,00,000 SFT"
+    },
+    {
+      "title": "Ginger Hotel",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/ONgoing project- Diary/Ginger Hotel.jpeg",
+      "type": "Hotel",
+      "category": "Hotel",
+      "sft": "60,000 SFT",
+      "contractType": "MEP CONTRACTS",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Beverly Hills",
+      "location": "Hyderabad",
+      "Scope of Work": "External Electrical Works.",
+      "image": "/Completed Project/Prestige Beverly Hills.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "19,00,000 SFT"
+    },
+    {
+      "title": "Prestige Primrose",
+      "location": "Bengaluru",
+      "Scope of Work": "Internal & External Electrical Works.",
+      "image": "/Completed Project/Prestige Primrose.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "14,00,000 SFT"
+    },
+    {
+      "title": "Honer Aquanties",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal Electrical Works.",
+      "image": "/Completed Project/honer.webp",
+      "type": "Residential",
+      "category": "Residential",
+      "sft": "10,00,000 SFT",
+      "contractType": "MEP CONTRACTS",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Prestige Skytech Commercial",
+      "location": "Hyderabad",
+      "Scope of Work": "Internal & External Electrical works.",
+      "image": "/Completed Project/Prestige Skytech Commercial Project.jpeg",
+      "type": "Commercial",
+      "category": "Commercial",
+      "sft": "28,00,000 SFT",
+      "contractType": "MEP CONTRACTS",
+      "services": [
+        "Electrical"
+      ]
+    },
+    {
+      "title": "Prestige Fairfield",
+      "location": "Bengaluru, Karnataka",
+      "Scope of Work": "Internal & External Electrical Works.",
+      "image": "/Completed Project/Prestige Fairfield.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "4,00,000 SFT"
+    },
+    {
+      "title": "OBLP Swaram",
+      "location": "Bengaluru",
+      "Scope of Work": "Electrical, PHE & Irrigation Works.",
+      "image": "/Completed Project/tata-one-bangalore-luxury- OBLP Swaram, Bengaluru.webp",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical",
+        "Plumbing & Public Health Engineering"
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "2,00,000 SFT"
     },
     {
       "title": "Palladium Phoenix Kassaku",
@@ -375,19 +639,6 @@
       "type": "Residential",
       "category": "Residential",
       "sft": "12,50,000 SFT",
-      "contractType": "MEP CONTRACTS",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Prestige Skytech Commercial",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal and External Electrical works.",
-      "image": "/Completed Project/Prestige Skytech Commercial Project.jpeg",
-      "type": "Commercial",
-      "category": "Commercial",
-      "sft": "28,00,000 SFT",
       "contractType": "MEP CONTRACTS",
       "services": [
         "Electrical"
@@ -407,17 +658,32 @@
       ]
     },
     {
-      "title": "Myhome Bhooja",
-      "location": "Hyderabad",
+      "title": "Prestige City Sarjapur",
+      "location": "Sarjapur, Bengaluru",
       "Scope of Work": "Internal Electrical Works.",
-      "image": "/Completed Project/myhomebooja.jpeg",
+      "image": "/Completed Project/Prestige City Sarjapur.jpeg",
       "type": "Residential",
       "category": "Residential",
-      "sft": "11,00,000 SFT",
-      "contractType": "MEP CONTRACTS",
       "services": [
         "Electrical"
-      ]
+      ],
+      "contractType": "MEP CONTRACTS",
+      "sft": "90,00,000 SFT"
+    },
+    {
+      "title": "Prestige Nautilus",
+      "location": "Mumbai",
+      "Scope of Work": "MEP Works.",
+      "image": "/Completed Project/Prestige Nautilus.jpeg",
+      "type": "Residential",
+      "category": "Residential",
+      "services": [
+        "Electrical",
+        "Plumbing & Public Health Engineering",
+        "Fire Fighting Systems",
+        "HVAC"
+      ],
+      "contractType": "MEP CONTRACTS"
     },
     {
       "title": "Aparna One",
@@ -472,19 +738,6 @@
       ]
     },
     {
-      "title": "BSCPL Bollineni Bion",
-      "location": "Hyderabad",
-      "Scope of Work": "Completed electrical infrastructure works.",
-      "image": "/Completed Project/bscpl_bollineni_bion_.png",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "15,00,000 SFT",
-      "contractType": "MEP CONTRACTS",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
       "title": "Indiabulls Skyforest",
       "location": "Mumbai",
       "Scope of Work": "Electrical & FF Works.",
@@ -496,19 +749,6 @@
       "services": [
         "Electrical",
         "Fire Fighting Systems"
-      ]
-    },
-    {
-      "title": "Indiabulls Sierra",
-      "location": "Vizag",
-      "Scope of Work": "Completed electrical infrastructure works.",
-      "image": "/Completed Project/indiabullsierra.webp",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "1,40,000 SFT",
-      "contractType": "MEP CONTRACTS",
-      "services": [
-        "Electrical"
       ]
     },
     {
@@ -545,19 +785,6 @@
       "type": "Residential",
       "category": "Residential",
       "sft": "8,00,000 SFT",
-      "contractType": "MEP CONTRACTS",
-      "services": [
-        "Electrical"
-      ]
-    },
-    {
-      "title": "Honer Aquanties",
-      "location": "Hyderabad",
-      "Scope of Work": "Internal Electrical Works.",
-      "image": "/Completed Project/honer.webp",
-      "type": "Residential",
-      "category": "Residential",
-      "sft": "10,00,000 SFT",
       "contractType": "MEP CONTRACTS",
       "services": [
         "Electrical"
@@ -605,7 +832,7 @@
     {
       "title": "IB Citra One09",
       "location": "Gurugram",
-      "Scope of Work": "PHE + FF + HVAC",
+      "Scope of Work": "PHE,FF,HVAC",
       "image": "/Completed Project/ibcitra.jpeg",
       "type": "Commercial",
       "category": "Commercial",

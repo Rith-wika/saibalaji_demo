@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Award, Users, Target, TrendingUp } from "lucide-react";
 import ourStoryImage from "@/assets/our-story.jpg";
 import JourneySection from "./JourneySection";
+import ExcellenceTimeline from "./ExcellenceTimeline";
 
 const OurStory = () => {
   const stats = [
@@ -52,25 +53,10 @@ const OurStory = () => {
         </div>
       </section>
 
-      {/* NEW SECTION: 24 Years of Excellence */}
+      {/* 24 Years of Excellence */}
       <section className="py-20 bg-gray-50">
         <div className="w-full px-4 md:px-10 lg:px-16">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="mb-16 text-center"
-          >
-            <h2 className="text-4xl font-bold mb-6 font-heading text-primary">24 Years of Engineering Excellence & Growth</h2>
-            <div className="max-w-4xl mx-auto text-left md:text-center space-y-4 text-lg text-gray-700">
-              <p>• Established in 2002 with core Electrical contracting in Hyderabad, Telangana</p>
-              <p>• Expanded operations to Bengaluru, Mumbai, Pune, Gurugram, and Vizag</p>
-              <p>• Super Grade “A” Electrical License Company (authorized up to 132 KV)</p>
-              <p>• 2019 – Established Sai Balaji MEP LLP for complete MEP Turnkey Solutions</p>
-              <p>• 2024 – Launched Sai Balaji Power Controls LLP (in-house manufacturing)</p>
-              <p>• 270+ professionals and 1000+ workforce across 50+ ongoing projects</p>
-            </div>
-          </motion.div>
+          <ExcellenceTimeline />
 
           {/* Image Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">

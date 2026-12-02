@@ -134,6 +134,9 @@ const Footer = () => {
 
           {/* Logos */}
           <div className="flex flex-col items-start md:items-center gap-4 mb-6 w-full">
+            <div className="w-full md:w-auto h-auto md:h-24 overflow-hidden flex items-center justify-center bg-white">
+              <img src="/logo-sai-infra.png" alt="SAI BALAJI Infra (India) Private Limited" className="w-full h-auto md:h-full md:w-auto object-contain p-0" />
+            </div>
             <div className="w-full md:w-auto h-auto md:h-24 overflow-hidden flex items-center justify-center bg-transparent">
               <img src="/MLP.jpeg" alt="SAI BALAJI Logo" className="w-full h-auto md:h-full md:w-auto object-contain p-0" />
             </div>

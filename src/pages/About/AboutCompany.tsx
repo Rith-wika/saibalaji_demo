@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from "@/components/ui/carousel";
 import { Card, CardContent } from "@/components/ui/card";
-import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, ChevronLeft, ChevronRight } from "lucide-react";
+import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, ChevronLeft, ChevronRight, Repeat } from "lucide-react";
+import CountUp from "@/components/motion/CountUp";
 import { PageHero } from "@/components/PageHero";
 
 const AboutCompany = () => {
@@ -79,6 +80,7 @@ const AboutCompany = () => {
     const messages = [
         {
             title: "MESSAGE FROM THE MANAGING DIRECTOR",
+            name: "Ramaprabhu",
             role: "Managing Director",
             image: "/persons/ramaprabhu.jpg",
             paragraphs: (
@@ -97,18 +99,19 @@ const AboutCompany = () => {
         },
         {
             title: "MESSAGE FROM THE EXECUTIVE DIRECTOR",
+            name: "Purshottam",
             role: "Executive Director",
             image: "/persons/purshottamu.jpg",
             paragraphs: (
                 <>
                     <p className="text-base">
-                        At Sai Balaji Infra (India) Pvt. Ltd., our commitment is to transform every project requirement into a successful outcome through effective execution and dedicated teamwork. Over the years, we have built our reputation by standing behind our commitments and ensuring that every project is carried forward with responsibility, precision, and a clear focus on results.
+                        At <span className="font-semibold text-foreground">Sai Balaji Infra (India) Pvt. Ltd.</span>  we are committed to turning every project requirement into successful outcomes through effective planning, seamless coordination, dedicated teamwork, and reliable execution. Our strength lies in understanding client expectations, delivering practical solutions, and ensuring every project is carried out with responsibility, precision, and consistent quality.
                     </p>
                     <p className="text-base">
-                        I believe that successful execution is the foundation of every strong business relationship. From planning and coordination to on-site execution and final delivery, every stage demands proper attention, teamwork, and accountability. Our approach is to understand client expectations, address challenges with practical solutions, and ensure that the quality of our work remains consistent across every project.
+                        We believe that successful execution builds lasting business relationships. From initial planning to on-site execution and final delivery, we focus on maintaining high standards, meeting commitments, and achieving results.
                     </p>
                     <p className="text-base">
-                        Moving forward, we remain committed to enhancing our execution capabilities, strengthening our teams, and maintaining the standards that define Sai Balaji. I sincerely appreciate the dedication of our employees and the continued trust of our clients and partners, whose support plays an important role in our journey.
+                        As we move forward, we remain dedicated to strengthening our capabilities, empowering our teams, and upholding the values that define Sai Balaji. We sincerely appreciate our employees, clients, and partners for their continued dedication, trust, and support.
                     </p>
                 </>
             ),
@@ -184,18 +187,18 @@ const AboutCompany = () => {
                                             {/* Content Grid */}
                                             <div className="grid lg:grid-cols-5 gap-12 items-center">
                                                 {/* Photo */}
-                                                <div className="lg:col-span-2 max-w-sm mx-auto w-full">
+                                                <div className="lg:col-span-2 max-w-md mx-auto w-full">
                                                     <div className="relative group">
                                                         <div className="absolute -inset-4 bg-gradient-to-br from-accent/20 to-primary/20 rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500" />
                                                         <div className="relative bg-white p-2 rounded-2xl shadow-xl">
                                                             <img
                                                                 src={m.image}
                                                                 alt={m.role}
-                                                                className="w-full h-auto rounded-xl object-cover aspect-[4/5]"
+                                                                className="w-auto max-w-full h-auto max-h-[26rem] mx-auto rounded-xl block"
                                                             />
-                                                            <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-accent/20">
-                                                                <h3 className="font-bold text-lg text-foreground">{m.role}</h3>
-                                                                <p className="text-sm text-muted-foreground">Sai Balaji Infra (India) Pvt. Ltd</p>
+                                                            <div className="mt-2 bg-white p-4 rounded-lg border border-accent/20 text-center">
+                                                                <h3 className="font-bold text-lg text-foreground">{m.name}</h3>
+                                                                <p className="text-sm text-accent font-semibold">{m.role}</p>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -215,12 +218,12 @@ const AboutCompany = () => {
                                                             <div className="mt-8 pt-6 border-t border-gray-200">
                                                                 <div className="flex items-end justify-between">
                                                                     <div>
-                                                                        <div className="font-heading text-lg font-bold uppercase tracking-[0.15em] text-primary">
-                                                                            {m.role}
+                                                                        <div className="font-heading text-xl font-bold tracking-wide text-primary">
+                                                                            {m.name}
                                                                         </div>
                                                                         <div className="w-10 h-0.5 bg-accent my-2 rounded-full" />
-                                                                        <p className="text-sm text-muted-foreground font-medium tracking-wide">
-                                                                            Sai Balaji Infra (India) Pvt. Ltd
+                                                                        <p className="text-sm text-muted-foreground font-semibold tracking-wide">
+                                                                            {m.role}
                                                                         </p>
                                                                     </div>
                                                                     <div className="hidden sm:block">
@@ -388,21 +391,126 @@ const AboutCompany = () => {
             </section>
 
             {/* Why Sai Balaji */}
-            <section className="py-20 bg-white">
-                <div className="container mx-auto px-4">
-                    <div className="max-w-4xl mx-auto text-center">
-                        <motion.h2
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            className="text-3xl font-bold mb-8 font-heading"
+            <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+                {/* blueprint grid + glows */}
+                <div
+                    aria-hidden
+                    className="absolute inset-0 opacity-[0.06]"
+                    style={{
+                        backgroundImage:
+                            "linear-gradient(#fff 1px, transparent 1px), linear-gradient(to right, #fff 1px, transparent 1px)",
+                        backgroundSize: "44px 44px",
+                    }}
+                />
+                <motion.div
+                    aria-hidden
+                    className="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-accent/25 blur-[110px]"
+                    animate={{ x: [0, 40, 0], y: [0, 30, 0] }}
+                    transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+                />
+                <div className="container mx-auto px-4 relative z-10">
+                    <div className="max-w-5xl mx-auto">
+                        <motion.div
+                            initial="hidden"
+                            whileInView="show"
+                            viewport={{ once: false, margin: "-60px" }}
+                            className="text-center mb-12"
                         >
-                            WHY SAI BALAJI
-                        </motion.h2>
+                            <motion.h2
+                                variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { duration: 0.7 } } }}
+                                className="text-3xl md:text-4xl font-bold font-heading"
+                            >
+                                WHY SAI BALAJI
+                            </motion.h2>
+                            <motion.span
+                                variants={{ hidden: { scaleX: 0 }, show: { scaleX: 1, transition: { duration: 0.8, delay: 0.25 } } }}
+                                className="block mx-auto mt-4 h-1 w-20 origin-center rounded-full bg-accent"
+                            />
+                        </motion.div>
+
+                        {/* pillars, taken from the paragraph below */}
+                        <motion.div
+                            initial="hidden"
+                            whileInView="show"
+                            viewport={{ once: false, margin: "-60px" }}
+                            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1 } } }}
+                            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-10"
+                        >
+                            {[
+                                { icon: BadgeCheck, label: "Quality" },
+                                { icon: Clock, label: "Timely Delivery" },
+                                { icon: ShieldCheck, label: "Client Trust" },
+                                { icon: Lightbulb, label: "Sustainability" },
+                                { icon: TrendingUp, label: "Value Engineering" },
+                                { icon: Repeat, label: "Repeat Customers" },
+                            ].map((p) => (
+                                <motion.div
+                                    key={p.label}
+                                    variants={{ hidden: { opacity: 0, y: 30, scale: 0.9 }, show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.5 } } }}
+                                    whileHover={{ y: -8 }}
+                                    className="group rounded-2xl border border-white/10 bg-white/5 p-5 text-center backdrop-blur-sm transition-colors hover:border-accent/60 hover:bg-white/10"
+                                >
+                                    <div className="mx-auto mb-3 grid h-14 w-14 place-items-center rounded-xl bg-accent/15 text-accent transition-all duration-300 group-hover:bg-accent group-hover:text-accent-foreground group-hover:rotate-6">
+                                        <p.icon className="h-7 w-7" />
+                                    </div>
+                                    <div className="text-sm font-semibold">{p.label}</div>
+                                </motion.div>
+                            ))}
+                        </motion.div>
+
+                        {/* repeat customers share */}
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: false, margin: "-60px" }}
+                            transition={{ duration: 0.7 }}
+                            className="mb-10 grid items-center gap-8 rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm md:grid-cols-[auto_1fr] md:p-10"
+                        >
+                            <motion.div initial="hidden" whileInView="show" viewport={{ once: false, margin: "-60px" }} className="relative mx-auto h-52 w-52">
+                                <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" role="img" aria-label="80% repeat customers, 20% new customers">
+                                    <circle cx="60" cy="60" r="48" fill="none" stroke="hsl(var(--accent) / 0.25)" strokeWidth="16" />
+                                    <motion.circle
+                                        cx="60" cy="60" r="48" fill="none" stroke="hsl(var(--accent))" strokeWidth="16" strokeLinecap="round"
+                                        strokeDasharray={2 * Math.PI * 48}
+                                        variants={{ hidden: { strokeDashoffset: 2 * Math.PI * 48 }, show: { strokeDashoffset: 2 * Math.PI * 48 * 0.2, transition: { duration: 1.4, ease: "easeOut" } } }}
+                                    />
+                                </svg>
+                                <div className="absolute inset-0 flex flex-col items-center justify-center">
+                                    <span className="text-4xl font-extrabold text-accent"><CountUp value="80%" /></span>
+                                    <span className="text-xs font-semibold uppercase tracking-wider text-primary-foreground/70">Repeat</span>
+                                </div>
+                            </motion.div>
+                            <div>
+                                <h3 className="mb-6 text-2xl font-bold">Our Customer Mix</h3>
+                                {[
+                                    { label: "Repeat Customers", pct: 80, bar: "bg-accent" },
+                                    { label: "New Additions", pct: 20, bar: "bg-white/70" },
+                                ].map((r, i) => (
+                                    <div key={r.label} className="mb-5 last:mb-0">
+                                        <div className="mb-2 flex justify-between text-sm font-semibold">
+                                            <span>{r.label}</span>
+                                            <span>{r.pct}%</span>
+                                        </div>
+                                        <div className="h-3 overflow-hidden rounded-full bg-white/10">
+                                            <motion.div
+                                                initial={{ width: 0 }}
+                                                whileInView={{ width: `${r.pct}%` }}
+                                                viewport={{ once: false, margin: "-60px" }}
+                                                transition={{ duration: 1.2, delay: 0.2 + i * 0.2, ease: "easeOut" }}
+                                                className={`h-full rounded-full ${r.bar}`}
+                                            />
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                        </motion.div>
+
                         <motion.p
-                            initial={{ opacity: 0 }}
-                            whileInView={{ opacity: 1 }}
-                            transition={{ delay: 0.2 }}
-                            className="text-lg text-gray-700 leading-relaxed max-w-3xl mx-auto"
+                            initial={{ opacity: 0, y: 24 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: false, margin: "-60px" }}
+                            transition={{ duration: 0.7, delay: 0.2 }}
+                            className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed max-w-3xl mx-auto text-center border-t border-white/10 pt-8"
                         >
                             Sai Balaji stands apart for its commitment to quality, timely delivery, client trust, sustainability, and value engineering. With integrated in-house capabilities, strong technical expertise, and consistent repeat business from leading developers, we deliver coordinated, reliable, and high-performance engineering solutions across India.
                         </motion.p>

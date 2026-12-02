@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { Phone, Mail, Share2 } from "lucide-react";
+import { Phone, Mail, Share2, Plus, BookOpen, FileText } from "lucide-react";
 import {
   FaLinkedinIn,
   FaFacebookF,
@@ -8,6 +8,75 @@ import {
   FaPhoneAlt,
   FaEnvelope,
 } from "react-icons/fa";
+
+/** Phones: one small button that opens Call / Email / Share / downloads, and fades while scrolling down. */
+const MobileLauncher = () => {
+  const [open, setOpen] = useState(false);
+  const [hidden, setHidden] = useState(false);
+
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (Math.abs(y - last) < 8) return;
+      setHidden(y > last && y > 120);
+      if (y > last) setOpen(false);
+      last = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const share = () => {
+    if (navigator.share) navigator.share({ title: document.title, url: window.location.href }).catch(() => {});
+    setOpen(false);
+  };
+
+  const items = [
+    { label: "Call", icon: <Phone size={18} />, href: "tel:+919014467222" },
+    { label: "Email", icon: <Mail size={18} />, href: "mailto:tenders@saibalajiinfra.com" },
+    { label: "Share", icon: <Share2 size={18} />, onClick: share },
+    { label: "Brochure", icon: <BookOpen size={18} />, href: "/Brochure-%20Sai%20Balaji%20Power%20Controls%20LLP.pdf", download: "Sai Balaji Brochure.pdf" },
+    { label: "Profile", icon: <FileText size={18} />, href: "/Profile%20-%20Sai%20Balaji%20Infra%20India%20Pvt.%20Ltd.pdf", download: "Sai Balaji Profile.pdf" },
+  ];
+
+  return (
+    <div
+      className={`fixed right-3 z-50 flex flex-col items-end gap-2 transition-all duration-300 ${hidden && !open ? "translate-y-4 opacity-30" : "opacity-100"}`}
+      style={{ bottom: "calc(env(safe-area-inset-bottom, 0px) + 16px)" }}
+    >
+      {open && (
+        <>
+          <button aria-label="Close menu" className="fixed inset-0 -z-10 cursor-default" onClick={() => setOpen(false)} />
+          {items.map((it) => {
+            const cls =
+              "flex items-center gap-2 rounded-full bg-white py-2 pl-3 pr-4 text-sm font-semibold text-primary shadow-lg border border-accent/30 active:scale-95";
+            return it.href ? (
+              <a key={it.label} href={it.href} download={it.download} className={cls} onClick={() => setOpen(false)}>
+                <span className="text-accent">{it.icon}</span>
+                {it.label}
+              </a>
+            ) : (
+              <button key={it.label} type="button" onClick={it.onClick} className={cls}>
+                <span className="text-accent">{it.icon}</span>
+                {it.label}
+              </button>
+            );
+          })}
+        </>
+      )}
+      <button
+        type="button"
+        aria-label={open ? "Close quick actions" : "Open quick actions"}
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+        className="grid h-11 w-11 place-items-center rounded-full bg-accent text-white shadow-lg"
+      >
+        <Plus size={22} className={`transition-transform duration-300 ${open ? "rotate-45" : ""}`} />
+      </button>
+    </div>
+  );
+};
 
 const FloatingButtons = () => {
   const [phoneOpen, setPhoneOpen] = useState(false);
@@ -79,6 +148,8 @@ const FloatingButtons = () => {
       shareTapRef.current = 0;
     }
   };
+
+  if (isMobile) return <MobileLauncher />;
 
   return (
     <div className="fixed right-2 top-1/4 z-50 flex flex-col gap-3 items-end">

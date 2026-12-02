@@ -11,8 +11,9 @@ export const productsData = [
         title: "Smart Electrical Panels",
         category: "Control & Automation",
         subtitle: "Low Voltage Panel Boards",
-        description: "State-of-the-art Low Voltage Panel Boards engineered for maximum reliability, safety, and intelligent control. Our panels cater to diverse industrial and commercial power distribution needs.",
-        image: "/Products/Electrical.jpg", // placeholder
+        description: "A complete range of Low Voltage panel boards for commercial, residential, institutional and industrial projects. The switchboard design is type-tested at CPRI as per IEC 61439, with ratings up to 5000 A (6300 A on request), and every Smart Panel carries a QR code for instant access to drawings, test reports and guides.",
+        image: "/Products/panels-lineup.webp",
+        gallery: ["/Products/panel-internals.webp", "/Products/panel-front.webp", "/Products/panel-metering.webp"],
         details: [
             "Power Control Centre (PCC) Panels",
             "Intelligent Power Control Centre (iPCC) Panels",
@@ -35,12 +36,16 @@ export const productsData = [
         title: "Cable Management System",
         category: "Infrastructure",
         subtitle: "Organized Cabling Solutions",
-        description: "Robust and versatile cable management systems designed to support, protect, and organize electrical cables in any facility. Ensuring safety and ease of maintenance.",
-        image: "/Products/Cable.png", // placeholder resembling metal structures/trays
+        description: "Perforated cable trays, ladder-type cable trays and raceways made in mild steel or pre-galvanised sheet, with hot-dip galvanised, pre-galvanised or powder-coated finish and widths up to 1200 mm. Manufactured to IS 1079:1973 and IS 513:1994 steel sheet standards.",
+        image: "/Products/tray-tee.webp",
+        gallery: ["/Products/tray-bends.webp", "/Products/tray-elbow.webp"],
         details: [
             "Perforated Cable Tray",
             "Ladder Type Cable Tray",
-            "Race Ways"
+            "Race Ways",
+            "Mild Steel or Pre-Galvanised Sheet",
+            "Hot-Dip Galvanised, Pre-Galvanised or Powder-Coated Finish",
+            "Widths up to 1200 mm"
         ]
     },
     {
@@ -48,12 +53,15 @@ export const productsData = [
         title: "Busways & Rising Mains",
         category: "Power Distribution",
         subtitle: "Efficient Power Transmission",
-        description: "High-efficiency busway systems for reliable power transmission. A compact and flexible alternative to traditional cabling for high-current distribution.",
-        image: "/Products/Busways.png", // placeholder
+        description: "Bus duct systems for reliable power transmission, from 25 A lighting bus ducts up to 6300 A LV bus duct systems. A compact and flexible alternative to traditional cabling for high-current distribution, supplied together with panels and trays as a complete low-voltage package.",
+        image: "/Products/Busways.png",
+        gallery: [] as string[],
         details: [
             "Air Insulated Bus Ducts",
             "Conventional Bus Duct",
-            "Sandwich Bus Duct"
+            "Sandwich Bus Duct",
+            "Lighting Bus Duct from 25 A",
+            "LV Bus Duct Systems up to 6300 A"
         ]
     }
 ];
@@ -75,7 +83,7 @@ export const ProductsHero = () => {
     const currentProduct = productsData[activeIndex];
 
     return (
-        <section className="relative h-[90vh] min-h-[700px] w-full bg-background overflow-hidden flex flex-col md:flex-row">
+        <section className="relative h-[50vh] min-h-[380px] max-h-[460px] w-full bg-background overflow-hidden flex flex-col md:flex-row">
             {/* Background Image with Overlay */}
             <div className="absolute inset-0 z-0">
                 <AnimatePresence mode='wait'>
@@ -99,19 +107,19 @@ export const ProductsHero = () => {
             </div>
 
             {/* Left Navigation (Numbers) */}
-            <div className="relative z-20 w-full md:w-32 flex md:flex-col items-center justify-center gap-8 p-4 hidden md:flex border-r border-white/5 bg-black/20 backdrop-blur-sm">
-                <div className="flex-1 flex flex-col justify-center gap-8">
+            <div className="relative z-20 w-full md:w-32 flex md:flex-col items-center justify-center gap-4 p-4 hidden md:flex border-r border-white/5 bg-black/20 backdrop-blur-sm">
+                <div className="flex-1 flex flex-col justify-center gap-4">
                     {productsData.map((product, index) => (
                         <button
                             key={product.id}
                             onClick={() => handleManualChange(index)}
-                            className="group relative flex items-center gap-4 py-2"
+                            className="group relative flex items-center justify-center w-full py-2"
                         >
-                            <div className="absolute right-0 top-1/2 -translate-y-1/2 w-1 h-0 bg-accent transition-all duration-300 opacity-0 group-hover:h-8 group-hover:opacity-100"
+                            <div className="absolute -right-4 top-1/2 -translate-y-1/2 w-1 h-0 bg-accent transition-all duration-300 opacity-0 group-hover:h-8 group-hover:opacity-100"
                                 style={{ height: activeIndex === index ? '32px' : '', opacity: activeIndex === index ? 1 : '' }}
                             />
 
-                            <span className={`text-xl font-mono transition-all duration-500 ${activeIndex === index ? 'text-accent font-bold scale-125 ml-4' : 'text-white/40 group-hover:text-white/70'}`}>
+                            <span className={`text-xl font-mono transition-all duration-500 ${activeIndex === index ? 'text-accent font-bold scale-125' : 'text-white/40 group-hover:text-white/70'}`}>
                                 0{index + 1}
                             </span>
                         </button>
@@ -131,7 +139,7 @@ export const ProductsHero = () => {
             </div>
 
             {/* Main Content */}
-            <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-16 lg:px-24 pt-20">
+            <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-16 lg:px-24 py-6">
                 <AnimatePresence mode='wait'>
                     <motion.div
                         key={activeIndex}
@@ -146,7 +154,7 @@ export const ProductsHero = () => {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ delay: 0.3 }}
-                            className="flex items-center gap-3 mb-6"
+                            className="flex items-center gap-3 mb-3"
                         >
                             <span className="h-0.5 w-12 bg-accent shadow-[0_0_10px_rgba(255,165,0,0.5)]" />
                             <span className="text-accent uppercase tracking-[0.2em] text-sm font-bold shadow-black drop-shadow-md">
@@ -155,15 +163,15 @@ export const ProductsHero = () => {
                         </motion.div>
 
                         {/* Title */}
-                        <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 leading-tight tracking-tight drop-shadow-lg">
+                        <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-1 leading-tight tracking-tight drop-shadow-lg">
                             {currentProduct.title}
                         </h1>
-                        <h2 className="text-2xl md:text-3xl text-white/70 font-light mb-8 font-sans">
+                        <h2 className="text-base md:text-xl text-white/70 font-light mb-3 font-sans">
                             {currentProduct.subtitle}
                         </h2>
 
                         {/* Description - Shortened for Hero */}
-                        <p className="text-lg text-white/80 mb-10 max-w-2xl leading-relaxed border-l-2 border-white/10 pl-6 line-clamp-3">
+                        <p className="text-sm md:text-base text-white/80 mb-4 max-w-2xl leading-relaxed border-l-2 border-white/10 pl-5 line-clamp-2">
                             {currentProduct.description}
                         </p>
 
@@ -175,12 +183,12 @@ export const ProductsHero = () => {
                             className="flex flex-wrap gap-4"
                         >
                             <Button
-                                size="lg"
+                                size="default"
                                 onClick={() => {
                                     const element = document.getElementById(`product-${currentProduct.id}`);
                                     element?.scrollIntoView({ behavior: 'smooth' });
                                 }}
-                                className="bg-accent hover:bg-accent/80 text-white rounded-full px-8 py-6 text-lg shadow-[0_0_20px_rgba(255,165,0,0.3)] hover:shadow-[0_0_30px_rgba(255,165,0,0.5)] transition-all"
+                                className="bg-accent hover:bg-accent/80 text-white rounded-full px-6 py-2 text-sm shadow-[0_0_20px_rgba(255,165,0,0.3)] hover:shadow-[0_0_30px_rgba(255,165,0,0.5)] transition-all"
                             >
                                 Explore Range <ChevronRight className="ml-2 w-5 h-5" />
                             </Button>

@@ -20,7 +20,7 @@ const certificationImages: CredentialImage[] = [
     { id: 2, src: "/achievements/electrical a-grade licence.jpg", alt: "Electrical A-Grade Licence", title: "Electrical A-Grade Licence" },
     { id: 3, src: "/achievements/iso 9001;2015 certificate.jpg", alt: "ISO 9001:2015 Certificate", title: "ISO 9001:2015 Certificate" },
     { id: 4, src: "/achievements/iso 45001;2018 health & safety certificate.jpg", alt: "ISO 45001:2018 Health & Safety Certificate", title: "ISO 45001:2018 Health & Safety Certificate" },
-    { id: 4, src: "/achievements/udyam.png", alt: "Udyam Certificate", title: "Udyam Certificate" },
+    { id: 4, src: "/achievements/udyam-2026.jpg", alt: "Udyam Certificate", title: "Udyam Certificate" },
 
 
 ];
