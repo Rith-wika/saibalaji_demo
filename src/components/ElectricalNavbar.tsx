@@ -126,19 +126,19 @@ const ElectricalNavbar: React.FC = () => {
           {/* TOP ROW: Company Logos & Certifications */}
           <div className="px-2 md:px-0 py-0.5 flex flex-col-reverse md:flex-row justify-between items-end md:items-center border-b border-gray-100/50 gap-2 md:gap-0">
             {/* Left: Additional Company Logos */}
-            <div className="flex items-center gap-2 md:gap-3">
-              <Link to="/" className="hidden lg:flex items-center">
-                <div className="h-9 md:h-11 flex items-center justify-center">
+            <div className="flex items-center gap-1.5 md:gap-3">
+              <Link to="/" className="flex items-center">
+                <div className="h-7 md:h-11 flex items-center justify-center">
                   <img src="/logo-sai-infra.png" alt="SAI BALAJI Infra (India) Private Limited" className="h-full w-auto object-contain" />
                 </div>
               </Link>
               <Link to="/group-companies/mep-llp" className="flex items-center">
-                <div className="h-8 md:h-11 flex items-center justify-center">
+                <div className="h-7 md:h-11 flex items-center justify-center">
                   <img src="/MLP.jpeg" alt="SAI BALAJI MEP LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>
               <Link to="/group-companies/power-control-llp" className="flex items-center">
-                <div className="h-8 md:h-11 flex items-center justify-center">
+                <div className="h-7 md:h-11 flex items-center justify-center">
                   <img src="/LLP.jpeg" alt="SAI BALAJI Power Control LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>

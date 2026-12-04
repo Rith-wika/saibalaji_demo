@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { PageHero } from "@/components/PageHero";
+import { MobileLauncher } from "@/components/FloatingButtons";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -235,7 +236,10 @@ const SaiBalajiPowerControl = () => {
             />
 
             {/* Floating downloads (same idea as the home page) */}
-            <div className="fixed right-3 md:right-6 bottom-20 md:bottom-24 z-40 flex flex-col gap-3">
+            <div className="md:hidden">
+                <MobileLauncher docsOnly docs={{ brochureHref: BROCHURE, brochureName: "Sai Balaji Power Controls LLP - Brochure.pdf", profileHref: PROFILE, profileName: "Sai Balaji Power Controls LLP - Profile.pdf" }} />
+            </div>
+            <div className="hidden md:flex fixed right-6 bottom-24 z-40 flex-col gap-3">
                 <a
                     href={BROCHURE}
                     download="Sai Balaji Power Controls LLP - Brochure.pdf"

@@ -10,7 +10,21 @@ import {
 } from "react-icons/fa";
 
 /** Phones: one small button that opens Call / Email / Share / downloads, and fades while scrolling down. */
-const MobileLauncher = () => {
+export interface MobileLauncherDocs {
+  brochureHref: string;
+  brochureName: string;
+  profileHref: string;
+  profileName: string;
+}
+
+const DEFAULT_DOCS: MobileLauncherDocs = {
+  brochureHref: "/Brochure-%20Sai%20Balaji%20Power%20Controls%20LLP.pdf",
+  brochureName: "Sai Balaji Brochure.pdf",
+  profileHref: "/Profile%20-%20Sai%20Balaji%20Infra%20India%20Pvt.%20Ltd.pdf",
+  profileName: "Sai Balaji Profile.pdf",
+};
+
+export const MobileLauncher = ({ docs = DEFAULT_DOCS, docsOnly = false }: { docs?: MobileLauncherDocs; docsOnly?: boolean }) => {
   const [open, setOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
 
@@ -32,13 +46,14 @@ const MobileLauncher = () => {
     setOpen(false);
   };
 
-  const items = [
+  const allItems = [
     { label: "Call", icon: <Phone size={18} />, href: "tel:+919014467222" },
     { label: "Email", icon: <Mail size={18} />, href: "mailto:tenders@saibalajiinfra.com" },
     { label: "Share", icon: <Share2 size={18} />, onClick: share },
-    { label: "Brochure", icon: <BookOpen size={18} />, href: "/Brochure-%20Sai%20Balaji%20Power%20Controls%20LLP.pdf", download: "Sai Balaji Brochure.pdf" },
-    { label: "Profile", icon: <FileText size={18} />, href: "/Profile%20-%20Sai%20Balaji%20Infra%20India%20Pvt.%20Ltd.pdf", download: "Sai Balaji Profile.pdf" },
+    { label: "Brochure", icon: <BookOpen size={18} />, href: docs.brochureHref, download: docs.brochureName },
+    { label: "Profile", icon: <FileText size={18} />, href: docs.profileHref, download: docs.profileName },
   ];
+  const items = docsOnly ? allItems.filter((it) => it.label === "Brochure" || it.label === "Profile") : allItems;
 
   return (
     <div
