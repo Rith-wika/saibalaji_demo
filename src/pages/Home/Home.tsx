@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Users, CalendarRange, CheckCircle2, Award, MapPin, ShieldCheck, Building2, HardHat, FileText, BookOpen } from "lucide-react";
 import heroImage from "@/assets/hero-bg.jpg";
-// import heroVideo from "@/assets/hero-video.mp4";
 import ServicesCarousel from "@/pages/Home/ServicesCarousel";
 import ClientCarousel from "@/pages/Home/ClientCarousel";
 import ProjectsSlider from "@/pages/Home/ProjectsSlider";
@@ -67,15 +66,6 @@ const Home = () => {
               <div className="absolute inset-0 bg-gradient-to-b from-primary/30 via-transparent to-primary/40" />
             </div>
 
-// {/* <a
-      //   aria-label="Chat on WhatsApp"
-      //   href={`https://wa.me/919848745295?text=${encodeURIComponent("Hi, I would like to know more about substation electrical services")}`}
-      //   target="_blank"
-      //   rel="noreferrer noopener"
-      //   className="fixed right-6 bottom-28 z-10 bg-green-600 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:h-16 hover:w-16 hover:shadow-2xl"
-      // >
-      //   <FaWhatsapp className="w-8 h-8" />
-      // </a> */}
 
             <a
               href="/Brochure-%20Sai%20Balaji%20Power%20Controls%20LLP.pdf"
@@ -159,10 +149,10 @@ const Home = () => {
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: false, margin: "-40px" }}
                     transition={{ duration: 0.4, delay: index * 0.05 }}
-                    className="bg-white p-4 rounded-xl shadow-sm border border-border/40 hover:border-accent/30 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center gap-3 group h-40"
+                    className="bg-white p-4 rounded-xl shadow-sm border border-border/40 hover:border-accent/30 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center gap-4 group h-52"
                   >
                     {city.image ? (
-                      <div className="w-16 h-16 rounded-full overflow-hidden shadow-sm border-2 border-transparent group-hover:border-accent transition-all duration-300">
+                      <div className="w-24 h-24 lg:w-28 lg:h-28 rounded-full overflow-hidden shadow-md border-2 border-transparent group-hover:border-accent transition-all duration-300">
                         <img
                           src={city.image}
                           alt={city.name}

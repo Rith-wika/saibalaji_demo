@@ -12,57 +12,62 @@ const journeyData: JourneyItem[] = [
     {
         year: "2002",
         title: "Inception",
-        description: "Started Sai Balaji Technologies Pvt Ltd with core Electrical contracting in Hyderabad, marking the beginning of our journey."
+        description: "Established Sai Balaji Electricals in Hyderabad, marking the beginning of our journey in electrical contracting."
     },
     {
         year: "2006",
-        title: "Early Growth",
-        description: "Expanded our operations significantly, strengthening the foundation for future infrastructure services."
+        title: "Business Expansion",
+        description: "Established Sai Balaji Technologies, expanding our business operations and strengthening our foundation in the electrical sector."
     },
     {
         year: "2011",
-        title: "Incorporation",
-        description: "Registered as Sai Balaji Infra India Pvt Ltd, a major milestone in our corporate expansion journey."
+        title: "Corporate Incorporation",
+        description: "Incorporated Sai Balaji Infra India Pvt. Ltd., marking a significant milestone in our corporate growth and development."
     },
     {
         year: "2012",
-        title: "Mumbai Projects",
-        description: "Successfully expanded our project footprint to Mumbai, taking on challenging work in the financial capital."
+        title: "Expansion into Mumbai",
+        description: "Extended our project execution capabilities to Mumbai, expanding our presence in a key commercial and infrastructure hub."
     },
     {
         year: "2014",
-        title: "Bengaluru Projects",
-        description: "Further expansion of our execution capabilities into the Bengaluru region, tapping into new technology markets."
+        title: "Expansion into Bengaluru",
+        description: "Entered the Bengaluru market, strengthening our regional presence and expanding our project portfolio."
     },
     {
         year: "2019",
-        title: "MEP LLP",
-        description: "Strategic expansion into Turnkey Solutions with the establishment of Sai Balaji MEP LLP."
+        title: "MEP Diversification",
+        description: "Established Sai Balaji MEP LLP, expanding into comprehensive MEP services, including PHE, HVAC, Fire Fighting and ELV."
     },
     {
         year: "2021",
-        title: "Pan India",
-        description: "Aggressive expansion into Gurugram and Vizag, solidifying our presence across the nation."
+        title: "Pan-India Expansion",
+        description: "Extended our operational presence to Gurugram and Visakhapatnam, further strengthening our geographical reach."
     },
     {
         year: "2022",
-        title: "Pune Office",
-        description: "Continued our geographic expansion by opening a new chapter in Pune to serve industrial hubs."
+        title: "Expansion into Pune",
+        description: "Expanded our project operations to Pune, strengthening our presence in the region's growing infrastructure and industrial sectors."
     },
     {
         year: "2023",
-        title: "Regional Branches",
-        description: "Major expansion milestone with the establishment of full-fledged branches in Bengaluru and Mumbai."
+        title: "Strengthening Regional Presence",
+        description: "Established full-fledged regional branches in Bengaluru and Mumbai to enhance operational capabilities and project coordination."
     },
     {
         year: "2024",
-        title: "Power Control",
-        description: "Vertical expansion into manufacturing with the launch of Sai Balaji Power Controls LLP."
+        title: "Manufacturing Diversification",
+        description: "Established Sai Balaji Power Controls LLP, marking our entry into LT Panel, Cable Management Solutions and Busduct manufacturing."
     },
     {
         year: "2025",
-        title: "CPRI Certified",
-        description: "Achieved CPRI Certification, expanding our quality credentials and commitment to safety."
+        title: "CPRI Certification",
+        description: "Achieved CPRI certification for type-tested LT Panels, strengthening our commitment to product quality, safety and compliance."
+    },
+    {
+        year: "2026",
+        title: "Entry into Data Centre Infrastructure",
+        description: "Expanded into the data centre segment with comprehensive MEP execution capabilities."
     }
 ];
 
@@ -86,7 +91,7 @@ const JourneySection = () => {
 
                     {/* Background Trace */}
                     <path
-                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 62 500"
+                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 89 500"
                         fill="none"
                         stroke="hsl(var(--muted-foreground) / 0.2)"
                         vectorEffect="non-scaling-stroke"
@@ -98,7 +103,7 @@ const JourneySection = () => {
                         initial={{ pathLength: 0 }}
                         whileInView={{ pathLength: 1 }}
                         transition={{ duration: 4, ease: "easeInOut" }}
-                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 62 500"
+                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 89 500"
                         fill="none"
                         stroke="hsl(var(--accent))"
                         vectorEffect="non-scaling-stroke"
@@ -123,6 +128,7 @@ const JourneySection = () => {
                 <JourneyNode item={journeyData[8]} x="10%" y="500px" delay={1.8} />
                 <JourneyNode item={journeyData[9]} x="36%" y="500px" delay={2.0} />
                 <JourneyNode item={journeyData[10]} x="62%" y="500px" delay={2.2} />
+                <JourneyNode item={journeyData[11]} x="89%" y="500px" delay={2.4} />
             </div>
 
             {/* Mobile Vertical Layout */}

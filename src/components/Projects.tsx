@@ -13,6 +13,19 @@ import { MapPin, Zap, CheckCircle, Search, X } from "lucide-react";
 import projectImage from "@/assets/projects.jpg";
 import projectData from "@/data/project.json";
 
+interface ProjectItem {
+  title: string;
+  location?: string;
+  image?: string;
+  category?: string;
+  type?: string;
+  contractType?: string;
+  sft?: string;
+  services?: string[];
+  "Scope of Work"?: string;
+  [key: string]: unknown;
+}
+
 const Projects = () => {
   const [ref, inView] = useInView({
     triggerOnce: true,
@@ -71,7 +84,7 @@ const Projects = () => {
   const completedServices = useMemo(() => availableServices, []);
 
   // --- Filtered Project Lists ---
-  const matchesSearch = (project: any) => {
+  const matchesSearch = (project: ProjectItem) => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return true;
     return [project.title, project.location, project.category, project.type, project.contractType, project["Scope of Work"], ...(project.services || [])]
@@ -85,7 +98,7 @@ const Projects = () => {
       const categoryMatch = ongoingType === "all" || project.category === ongoingType;
       const locationMatch = ongoingLocation === "all" || project.location === ongoingLocation;
       // Check if the service array includes the selected service
-      const serviceMatch = ongoingService === "all" || ((project as any).services && (project as any).services.includes(ongoingService));
+      const serviceMatch = ongoingService === "all" || (project.services?.includes(ongoingService) ?? false);
       return categoryMatch && locationMatch && serviceMatch;
     });
   }, [ongoingProjects, ongoingType, ongoingLocation, ongoingService, searchQuery]);
@@ -96,7 +109,7 @@ const Projects = () => {
       const categoryMatch = completedCategory === "all" || project.category === completedCategory;
       const contractMatch = completedContract === "all" || project.contractType === completedContract;
       // Check if the service array includes the selected service
-      const serviceMatch = completedService === "all" || ((project as any).services && (project as any).services.includes(completedService));
+      const serviceMatch = completedService === "all" || (project.services?.includes(completedService) ?? false);
 
       if (!categoryMatch || !contractMatch || !serviceMatch) return false;
 
@@ -110,7 +123,7 @@ const Projects = () => {
     });
   }, [completedProjects, completedContract, completedSubFilter, completedCategory, completedService, searchQuery]);
 
-  const ProjectCard = ({ project, index }: { project: any; index: number }) => (
+  const ProjectCard = ({ project, index }: { project: ProjectItem; index: number }) => (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -129,7 +142,7 @@ const Projects = () => {
               {project.category}
             </Badge>
             {/* Map through services array */}
-            {(project as any).services && (project as any).services.map((service: string, i: number) => (
+            {project.services?.map((service, i) => (
               <Badge key={i} variant="secondary" className="backdrop-blur-md bg-white/80">
                 {service}
               </Badge>

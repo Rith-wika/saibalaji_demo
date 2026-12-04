@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from "@/components/ui/carousel";
 import { Card, CardContent } from "@/components/ui/card";
-import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, ChevronLeft, ChevronRight, Repeat } from "lucide-react";
+import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, ChevronLeft, ChevronRight, Repeat, Factory, Wrench, Handshake, MapPin } from "lucide-react";
 import CountUp from "@/components/motion/CountUp";
 import { PageHero } from "@/components/PageHero";
 
@@ -505,15 +505,61 @@ const AboutCompany = () => {
                             </div>
                         </motion.div>
 
-                        <motion.p
-                            initial={{ opacity: 0, y: 24 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: false, margin: "-60px" }}
-                            transition={{ duration: 0.7, delay: 0.2 }}
-                            className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed max-w-3xl mx-auto text-center border-t border-white/10 pt-8"
-                        >
-                            Sai Balaji stands apart for its commitment to quality, timely delivery, client trust, sustainability, and value engineering. With integrated in-house capabilities, strong technical expertise, and consistent repeat business from leading developers, we deliver coordinated, reliable, and high-performance engineering solutions across India.
-                        </motion.p>
+                        {/* what sets us apart */}
+                        <div className="border-t border-white/10 pt-10">
+                            <motion.p
+                                initial={{ opacity: 0, y: 24 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: false, margin: "-60px" }}
+                                transition={{ duration: 0.7 }}
+                                className="text-center text-xl md:text-2xl font-semibold leading-snug max-w-3xl mx-auto mb-10"
+                            >
+                                Sai Balaji stands apart for{" "}
+                                <span className="text-accent">quality, timely delivery, client trust, sustainability</span> and{" "}
+                                <span className="text-accent">value engineering</span>.
+                            </motion.p>
+
+                            <motion.div
+                                initial="hidden"
+                                whileInView="show"
+                                viewport={{ once: false, margin: "-60px" }}
+                                variants={{ hidden: {}, show: { transition: { staggerChildren: 0.15 } } }}
+                                className="grid gap-6 md:grid-cols-3"
+                            >
+                                {[
+                                    { icon: Factory, title: "Integrated In-House Capabilities", text: "Design, manufacturing and execution under one roof for better control of quality and schedule." },
+                                    { icon: Wrench, title: "Strong Technical Expertise", text: "Experienced engineers and specialists across electrical, mechanical, plumbing and low-current systems." },
+                                    { icon: Handshake, title: "Repeat Business from Leading Developers", text: "Long-standing relationships built on trust, with most of our work coming from returning clients." },
+                                ].map((c) => (
+                                    <motion.div
+                                        key={c.title}
+                                        variants={{ hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
+                                        whileHover={{ y: -6 }}
+                                        className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-7 backdrop-blur-sm transition-colors hover:border-accent/60"
+                                    >
+                                        <span className="absolute left-0 top-0 h-1 w-full bg-gradient-to-r from-accent to-transparent" />
+                                        <div className="mb-4 grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent">
+                                            <c.icon className="h-6 w-6" />
+                                        </div>
+                                        <h4 className="mb-2 text-lg font-bold">{c.title}</h4>
+                                        <p className="text-sm leading-relaxed text-primary-foreground/75">{c.text}</p>
+                                    </motion.div>
+                                ))}
+                            </motion.div>
+
+                            <motion.div
+                                initial={{ opacity: 0, y: 24 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: false, margin: "-60px" }}
+                                transition={{ duration: 0.7, delay: 0.2 }}
+                                className="mt-10 flex flex-col items-center gap-4 rounded-2xl bg-gradient-to-r from-accent/25 via-accent/10 to-accent/25 border border-accent/30 p-6 text-center md:flex-row md:text-left md:gap-6 md:p-8"
+                            >
+                                <MapPin className="h-10 w-10 shrink-0 text-accent" />
+                                <p className="text-lg md:text-xl leading-relaxed">
+                                    We deliver <strong className="text-accent">coordinated, reliable and high-performance</strong> engineering solutions across India.
+                                </p>
+                            </motion.div>
+                        </div>
                     </div>
                 </div>
             </section>

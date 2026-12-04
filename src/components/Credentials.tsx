@@ -33,7 +33,7 @@ const achievementImages: CredentialImage[] = [
 ];
 
 // Reusable Image Grid Component
-const ImageGrid = ({ images, inView, triggerRef, variant = 'full' }: { images: CredentialImage[], inView: boolean, triggerRef: any, variant?: 'standard' | 'full' }) => (
+const ImageGrid = ({ images, inView, triggerRef, variant = 'full' }: { images: CredentialImage[], inView: boolean, triggerRef: (node?: Element | null) => void, variant?: 'standard' | 'full' }) => (
     <div ref={triggerRef} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {images.map((image, index) => (
             <Dialog key={image.id}>

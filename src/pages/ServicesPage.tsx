@@ -255,7 +255,7 @@ const ServicesPage = () => {
         "Ducting with Thermal & Acoustic Insulation",
         "Installation, Testing & Commissioning",
       ],
-      image: distributionImage,
+      image: "/services/hvac.jpeg",
     },
   ], []);
 

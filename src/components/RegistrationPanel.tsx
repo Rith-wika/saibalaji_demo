@@ -1,6 +1,5 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
-import { Building2, Check, Copy, Landmark, ShieldCheck, Zap } from "lucide-react";
+import { Building2, Landmark, ShieldCheck, Zap } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
 
 export interface RegistrationItem {
@@ -34,44 +33,29 @@ const splitLicence = (v: string) => {
   return m ? { number: m[1], qualifier: m[2] } : { number: v, qualifier: "" };
 };
 
-const CopyButton = ({ value }: { value: string }) => {
-  const [done, setDone] = useState(false);
-  const copy = async () => {
-    try {
-      await navigator.clipboard.writeText(value);
-      setDone(true);
-      setTimeout(() => setDone(false), 1600);
-    } catch {
-      /* clipboard unavailable: the value stays selectable on screen */
-    }
-  };
-  return (
-    <button
-      type="button"
-      onClick={copy}
-      aria-label={done ? "Copied" : `Copy ${value}`}
-      className="inline-flex shrink-0 items-center gap-1.5 rounded-md border border-border px-2.5 py-1.5 text-xs font-semibold text-primary transition-colors hover:border-accent hover:bg-accent hover:text-accent-foreground"
-    >
-      {done ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-      {done ? "Copied" : "Copy"}
-    </button>
-  );
+/** Hides the middle of a registration number with asterisks (first 2 and last 2 characters stay visible; separators are kept). */
+const mask = (v: string) => {
+  const total = (v.match(/[A-Za-z0-9]/g) || []).length;
+  let seen = 0;
+  return v.replace(/[A-Za-z0-9]/g, (c) => {
+    seen += 1;
+    return seen <= 2 || seen > total - 2 ? c : "*";
+  });
 };
 
 const Row = ({ item, group }: { item: RegistrationItem; group: GroupKey }) => {
   const value = clean(group, item.value);
   const lic = group === "licence" ? splitLicence(value) : null;
-  const text = lic ? lic.number : value;
+  const text = mask(lic ? lic.number : value);
   return (
     <div className="flex flex-col gap-2 border-t border-border px-5 py-4 transition-colors hover:bg-secondary/40 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
       <div className="min-w-0">
         <div className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{item.title.replace(/\.$/, "")}</div>
-        <div className="mt-1 break-all font-mono text-base font-bold tracking-wide text-primary md:text-lg">{text}</div>
+        <div className="mt-1 select-none break-all font-mono text-base font-bold tracking-wide text-primary md:text-lg" onCopy={(e) => e.preventDefault()}>{text}</div>
         {lic?.qualifier && (
           <div className="mt-1 inline-block rounded bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent">{lic.qualifier}</div>
         )}
       </div>
-      <CopyButton value={text} />
     </div>
   );
 };

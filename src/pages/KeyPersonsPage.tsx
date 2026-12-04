@@ -47,6 +47,77 @@ const KeyPersonsPage = () => {
       mail: "prasad.w@saibalajiinfra.com",
       phone: "+91 7207974311",
     },
+    // Images to be added later: set `image` to the photo path (e.g. "persons/name.jpg")
+    {
+      name: "Irgam Reddy",
+      position: "GM- Accounts",
+      image: "",
+      mail: "iragamreddy@saibalajiinfra.com",
+      phone: "+91 97049 67983",
+    },
+    {
+      name: "Venkat Reddy",
+      position: "Sr. Manager Billing",
+      image: "/persons/Venkat%20Reddy.jpeg",
+      mail: "venkatreddy@saibalajiinfra.com",
+      phone: "+91 9951530261",
+    },
+    {
+      name: "Jayalaxmi",
+      position: "Purchase Manager",
+      image: "/persons/Jayalaxmi.jpeg",
+      mail: "jayalakshmi@saibalajiinfra.com",
+      phone: "+91 91003 36007",
+    },
+    {
+      name: "Veera Ramesh",
+      position: "QS- Manager",
+      image: "/persons/Veera%20Ramesh.jpeg",
+      mail: "",
+      phone: "+91 96422 41494",
+    },
+    {
+      name: "Aman Verma",
+      position: "Manager- Business Development",
+      image: "/persons/Aman%20Verma%20-%20web.jpg",
+      mail: "aman.verma@saibalajiinfra.com",
+      phone: "+91 7013696192",
+    },
+    {
+      name: "Bimalendu Payara",
+      position: "General Manager",
+      image: "/persons/Bimalendu%20Payara.jpeg",
+      mail: "bimalendupayra@saibalajinfra.com",
+      phone: "+91 70214 35672",
+    },
+    {
+      name: "Satheesh K",
+      position: "Regional Manager",
+      image: "/persons/Sateesh.jpeg",
+      mail: "satish.k@saibalajiinfra.com",
+      phone: "+91 86393 68573",
+    },
+    {
+      name: "Arvind Kadam",
+      position: "AVP- Projects",
+      image: "/persons/Arvind%20Kadam.jpeg",
+      mail: "arvindkadam@saibalajiinfra.com",
+      phone: "+91 89283 31821",
+    },
+    {
+      name: "Vijayshankar",
+      position: "Sr. Project Manager",
+      image: "/persons/Vijay%20Shankar.jpeg",
+      mail: "vijayshankar@saibalajiinfra.com",
+      phone: "+91 88923 46162",
+    },
+    {
+      name: "Dodla Sharada",
+      position: "Accounts Executive",
+      image: "",
+      mail: "",
+      phone: "+91 83094 14489",
+    },
   ];
 
   return (
@@ -108,11 +179,25 @@ const KeyPersonsPage = () => {
 
                   {/* Image Section */}
                   <div className="relative h-[400px] w-full">
-                    <img
-                      src={person.image}
-                      alt={person.name}
-                      className="w-full h-full object-cover object-top transition-smooth duration-700 hover:scale-105"
-                    />
+                    {person.image ? (
+                      <img
+                        src={person.image}
+                        alt={person.name}
+                        className="w-full h-full object-cover object-top transition-smooth duration-700 hover:scale-105"
+                      />
+                    ) : (
+                      <div className="w-full h-full bg-primary/10 flex items-center justify-center">
+                        <span className="text-6xl font-bold text-primary/40">
+                          {person.name
+                            .replace(/^(Mr|Ms|Mrs)\.?\s*/i, "")
+                            .split(" ")
+                            .map((w) => w[0])
+                            .slice(0, 2)
+                            .join("")
+                            .toUpperCase()}
+                        </span>
+                      </div>
+                    )}
                   </div>
 
                   {/* Content Section */}
@@ -135,13 +220,15 @@ const KeyPersonsPage = () => {
                         <Phone className="w-5 h-5" />
                       </a>
 
-                      <a
-                        href={`mailto:${person.mail}`}
-                        className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110"
-                        title={person.mail}
-                      >
-                        <Mail className="w-5 h-5" />
-                      </a>
+                      {person.mail && (
+                        <a
+                          href={`mailto:${person.mail}`}
+                          className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md hover:scale-110"
+                          title={person.mail}
+                        >
+                          <Mail className="w-5 h-5" />
+                        </a>
+                      )}
                     </div>
                   </CardContent>
                 </Card>

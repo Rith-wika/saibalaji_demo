@@ -2,24 +2,26 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import ScrollToTop from "./components/ScrollTop";
-import Home from "./pages/Home/Home";
-import AboutCompany from "./pages/About/AboutCompany";
-import OurStory from "./pages/About/OurStory";
-import ClientList from "./pages/About/ClientList";
-import ProductsPage from "./pages/ProductsPage";
-import Projects from "./components/Projects";
-import ServicesPage from "./pages/ServicesPage";
-import Credentials from "./components/Credentials";
-import KeyPersonsPage from "./pages/KeyPersonsPage";
-import Gallery from "./components/Gallery";
+import RouteMeta from "./components/RouteMeta";
+const Home = lazy(() => import("./pages/Home/Home"));
+const AboutCompany = lazy(() => import("./pages/About/AboutCompany"));
+const OurStory = lazy(() => import("./pages/About/OurStory"));
+const ClientList = lazy(() => import("./pages/About/ClientList"));
+const ProductsPage = lazy(() => import("./pages/ProductsPage"));
+const Projects = lazy(() => import("./components/Projects"));
+const ServicesPage = lazy(() => import("./pages/ServicesPage"));
+const Credentials = lazy(() => import("./components/Credentials"));
+const KeyPersonsPage = lazy(() => import("./pages/KeyPersonsPage"));
+const Gallery = lazy(() => import("./components/Gallery"));
 
-import Contact from "./components/Contact";
-import NotFound from "./pages/NotFound";
-import SaiBalajiMEP from "./pages/GroupCompanies/SaiBalajiMEP";
-import SaiBalajiPowerControl from "./pages/GroupCompanies/SaiBalajiPowerControl";
+const Contact = lazy(() => import("./components/Contact"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const SaiBalajiMEP = lazy(() => import("./pages/GroupCompanies/SaiBalajiMEP"));
+const SaiBalajiPowerControl = lazy(() => import("./pages/GroupCompanies/SaiBalajiPowerControl"));
 
 const queryClient = new QueryClient();
 
@@ -30,6 +32,8 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <RouteMeta />
+        <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
@@ -37,11 +41,6 @@ const App = () => (
             <Route path="about-company" element={<AboutCompany />} />
             <Route path="our-story" element={<OurStory />} />
             <Route path="client-list" element={<ClientList />} />
-
-            {/* Keep old routes temporarily if needed, or remove them. User requested removal from dropdown, but good to have redirects or just new structure. 
-                I'll keep the old 'about' as an alias or just leave it out as requested clean up. 
-                Existing links might break so I will comment them out or remove. 
-            */}
 
             <Route path="products" element={<ProductsPage />} />
             <Route path="projects" element={<Projects />} />
@@ -57,9 +56,9 @@ const App = () => (
             <Route path="group-companies/mep-llp" element={<SaiBalajiMEP />} />
             <Route path="group-companies/power-control-llp" element={<SaiBalajiPowerControl />} />
           </Route>
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

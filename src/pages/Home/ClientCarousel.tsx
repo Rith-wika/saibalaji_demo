@@ -18,10 +18,7 @@ const MarqueeRow = ({
     return (
         <div
             className="relative flex overflow-hidden group select-none"
-            style={{
-                // @ts-ignore
-                "--duration": `${speed}s`,
-            }}
+            style={{ "--duration": `${speed}s` } as React.CSSProperties}
         >
             <div
                 className={`flex min-w-full shrink-0 items-center gap-16 py-4 group-hover:[animation-play-state:paused] ${direction === "left" ? "animate-marquee-left" : "animate-marquee-right"

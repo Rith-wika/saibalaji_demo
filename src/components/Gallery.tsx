@@ -13,7 +13,9 @@ interface ProjectImage {
 }
 
 const categories = [
-  { key: "product_installation", label: "Product Installation" },
+  // To bring back the Product Installation tab once photos are available:
+  // 1) uncomment the line below, 2) add the photos to gallery.json with "category": "product_installation".
+  // { key: "product_installation", label: "Product Installation" },
   { key: "execution", label: "Execution Photos" },
 ];
 
@@ -91,7 +93,7 @@ const Gallery = () => {
           </motion.div>
 
           {/* Filtering Buttons */}
-          <div className="flex justify-center flex-wrap gap-4 mb-12">
+          <div className={`${categories.length > 1 ? "flex" : "hidden"} justify-center flex-wrap gap-4 mb-12`}>
             {categories.map((category) => (
               <motion.button
                 key={category.key}
