@@ -51,7 +51,7 @@ const KeyPersonsPage = () => {
     {
       name: "Mr. Irgam Reddy",
       position: "GM- Accounts",
-      image: "/persons/Irgam%20Reddy%20-%20web.jpg",
+      image: "/persons/Irgam%20Reddy.jpg",
       mail: "iragamreddy@saibalajiinfra.com",
       phone: "+91 97049 67983",
     },
@@ -79,7 +79,7 @@ const KeyPersonsPage = () => {
     {
       name: "Mr. Aman Verma",
       position: "Manager- Business Development",
-      image: "/persons/Aman%20Verma%20-%20web.jpg",
+      image: "/persons/Aman%20Verma.jpg",
       mail: "aman.verma@saibalajiinfra.com",
       phone: "+91 7013696192",
     },
@@ -114,7 +114,7 @@ const KeyPersonsPage = () => {
     {
       name: "Ms. Dodla Sharada",
       position: "Accounts Executive",
-      image: "/persons/Dodla%20Sharada%20-%20web.jpg",
+      image: "/persons/Dodla%20Sharada.jpg",
       mail: "",
       phone: "+91 83094 14489",
     },
