@@ -6,6 +6,28 @@ interface Client {
     description: string;
 }
 
+/**
+ * Logos are shown in a box of similar visual weight: wide wordmarks are limited by width,
+ * while tall / squarish logos (which would look small at a fixed height) get extra height.
+ */
+const logoHeightFor = (ratio: number) => (ratio < 1 ? 7 : ratio < 1.3 ? 5.5 : 4.5);
+
+const ClientLogo = ({ client }: { client: Client }) => (
+    <img
+        src={client.logo}
+        alt={client.name}
+        title={client.name}
+        className="w-auto object-contain transition-all duration-300 transform hover:scale-110 cursor-pointer"
+        style={{ height: "4.5rem", maxWidth: "14rem" }}
+        onLoad={(e) => {
+            const img = e.currentTarget;
+            if (img.naturalWidth && img.naturalHeight) {
+                img.style.height = `${logoHeightFor(img.naturalWidth / img.naturalHeight)}rem`;
+            }
+        }}
+    />
+);
+
 const MarqueeRow = ({
     items,
     direction = "left",
@@ -27,14 +49,9 @@ const MarqueeRow = ({
                 {items.map((client, idx) => (
                     <div
                         key={`${client.name}-${idx}`}
-                        className="w-auto h-16 flex items-center justify-center px-4"
+                        className="w-auto h-28 flex items-center justify-center px-4"
                     >
-                        <img
-                            src={client.logo}
-                            alt={client.name}
-                            className="max-w-full max-h-full object-contain transition-all duration-300 transform hover:scale-110 cursor-pointer"
-                            title={client.name}
-                        />
+                        <ClientLogo client={client} />
                     </div>
                 ))}
             </div>
@@ -46,14 +63,9 @@ const MarqueeRow = ({
                 {items.map((client, idx) => (
                     <div
                         key={`${client.name}-duplicate-${idx}`}
-                        className="w-auto h-16 flex items-center justify-center px-4"
+                        className="w-auto h-28 flex items-center justify-center px-4"
                     >
-                        <img
-                            src={client.logo}
-                            alt={client.name}
-                            className="max-w-full max-h-full object-contain transition-all duration-300 transform hover:scale-110 cursor-pointer"
-                            title={client.name}
-                        />
+                        <ClientLogo client={client} />
                     </div>
                 ))}
             </div>

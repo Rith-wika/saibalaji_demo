@@ -177,8 +177,8 @@ const operations = [
 const clients = [
     ["Aparna", "Aparna Logo.png"], ["Godrej Properties", "Godrej Properties.jfif"], ["My Home", "Myhome Logo.jpg"],
     ["Indiabulls", "indiabulls-logo.png"], ["BSCPL", "BSCPL logo.jpeg"], ["Brigade", "Brigade_Group_Logo.jpeg"],
-    ["Honer Homes", "Honor Homes.jpg"], ["House of Hiranandani", "Hiranandani Group Logo.jpeg"], ["Kessaku", "Kessaku.png"],
-    ["IVRCL", "IVRCL Logo.jpg"], ["Dr. Reddy's", "Dr. Labs Logo.png"], ["Aurobindo", "Aurobindo Logo.jpg"],
+    ["Honer Homes", "Honor Homes.jpg"], ["House of Hiranandani", "Hiranandani Group Logo.jpeg"], ["Phoenix Mills Group", "Phoenix Mills.jpg"],
+    ["IVRCL", "IVRCL Logo.jpg"], 
     ["Maytas", "Maytas-Logo.jpg"], ["Pooja Crafted Homes", "Pooja Crafted Homes Logo.jpg"], ["Lodha", "Lodha---New-LOgo.png"],
     ["IL&FS", "ilfs lOgo.jpg"], ["Mahindra Lifespaces", "Mahindra Life spaces Logo.jpg"], ["Chidrupi Towers", "Chidrupi Towers.png"],
 ];

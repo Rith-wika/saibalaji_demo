@@ -21,7 +21,7 @@
   },
   {
     "name": "Brigade Group",
-    "logo": "/clients/Brigade_Group_Logo.jpeg",
+    "logo": "/clients/Brigade Group.png",
     "description": "Real Estate Developers"
   },
   {
@@ -55,11 +55,6 @@
     "description": "Diversified Business Conglomerate"
   },
   {
-    "name": "Aurobindo Pharma",
-    "logo": "/clients/Aurobindo Logo.jpg",
-    "description": "Pharmaceuticals"
-  },
-  {
     "name": "BITS Pilani",
     "logo": "/clients/BITS_Pilani-Logo.svg.png",
     "description": "Higher Education Institution"
@@ -75,18 +70,13 @@
     "description": "Residential Project"
   },
   {
-    "name": "Dr. Labs",
-    "logo": "/clients/Dr. Labs Logo.png",
-    "description": "Healthcare & Diagnostics"
-  },
-  {
     "name": "Hiranandani Group",
     "logo": "/clients/Hiranandani Group Logo.jpeg",
     "description": "Real Estate Developers"
   },
   {
-    "name": "Kessaku Palladium",
-    "logo": "/clients/Kessaku.png",
+    "name": "Phoenix Mills Group",
+    "logo": "/clients/Phoenix Mills.jpg",
     "description": "Luxury Apartments"
   },
   {
@@ -138,5 +128,40 @@
     "name": "Western Constructions",
     "logo": "/clients/western_constructions_official_logo.jpg",
     "description": "Construction Company"
+  },
+  {
+    "name": "Puravankara",
+    "logo": "/clients/Puravankara.png",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "Adarsh Group",
+    "logo": "/clients/Adarsh Group.png",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "DivyaSree",
+    "logo": "/clients/DivyaSree.png",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "Terminus Group",
+    "logo": "/clients/Terminus.png",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "Birla Estates",
+    "logo": "/clients/Birla Estates.jpeg",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "CtrlS Datacenters",
+    "logo": "/clients/ctrls.jpeg",
+    "description": "Data Centre Services"
+  },
+  {
+    "name": "Disha Habitat",
+    "logo": "/clients/Disha Habitat.jpg",
+    "description": "Real Estate Developers"
   }
 ]

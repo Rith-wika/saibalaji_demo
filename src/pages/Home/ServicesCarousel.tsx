@@ -11,18 +11,6 @@ import "swiper/css/navigation";
 
 const services = [
   {
-    id: "hvac-systems",
-    title: "HVAC Systems",
-    points: [
-      "Centralized & VRF / VRV Air Conditioning Systems",
-      "Chilled Water, AHU & FCU Systems",
-      "Ventilation, Fresh Air & Exhaust Systems",
-      "Ducting with Thermal & Acoustic Insulation",
-      "Installation, Testing & Commissioning",
-    ],
-    image: "/services/hvac.jpeg",
-  },
-  {
     id: "electrical-services",
     title: "Electrical Services",
     points: [
@@ -57,6 +45,18 @@ const services = [
       "Statutory compliance & approvals",
     ],
     image: "/services/firefighting.jpg",
+  },
+  {
+    id: "hvac-systems",
+    title: "HVAC Systems",
+    points: [
+      "Centralized & VRF / VRV Air Conditioning Systems",
+      "Chilled Water, AHU & FCU Systems",
+      "Ventilation, Fresh Air & Exhaust Systems",
+      "Ducting with Thermal & Acoustic Insulation",
+      "Installation, Testing & Commissioning",
+    ],
+    image: "/services/hvac.jpeg",
   },
   {
     id: "elv-systems",

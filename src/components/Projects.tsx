@@ -34,6 +34,7 @@ const Projects = () => {
 
   const [searchParams] = useSearchParams();
   const serviceParam = searchParams.get("service");
+  const categoryParam = searchParams.get("category");
 
   // --- Updated Project Data with types and contracts ---
 
@@ -56,6 +57,13 @@ const Projects = () => {
       setCompletedService(serviceParam);
     }
   }, [serviceParam]);
+
+  // --- Initialize category filter from URL param (e.g. from the home page category cards) ---
+  useEffect(() => {
+    if (!categoryParam) return;
+    if (ongoingProjects.some((p) => p.category === categoryParam)) setOngoingType(categoryParam);
+    if (completedProjects.some((p) => p.category === categoryParam)) setCompletedCategory(categoryParam);
+  }, [categoryParam, ongoingProjects, completedProjects]);
 
   // --- Reset sub-filter when primary completed contract filter changes ---
   useEffect(() => {
@@ -225,7 +233,16 @@ const Projects = () => {
             )}
           </div>
 
-          <Tabs defaultValue="ongoing" className="w-full">
+          <Tabs
+            defaultValue={
+              categoryParam &&
+              !ongoingProjects.some((p) => p.category === categoryParam) &&
+              completedProjects.some((p) => p.category === categoryParam)
+                ? "completed"
+                : "ongoing"
+            }
+            className="w-full"
+          >
             <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-12">
               <TabsTrigger value="ongoing" className="text-base">
                 <Zap className="w-4 h-4 mr-2" />
