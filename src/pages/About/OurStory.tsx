@@ -62,10 +62,11 @@ const OurStory = () => {
           {/* Capability cards (MEP-style) */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "HVAC", img: "/images/hvac.png", text: "Central air conditioning, chilled water, ventilation and ducting systems for optimal climate control." },
               { title: "Electrical", img: "/images/electrical.png", text: "HT/LT installations, transformers and power distribution systems for industrial and commercial needs." },
-              { title: "Plumbing", img: "/images/plumbing.png", text: "Water supply, drainage and public health engineering networks for buildings and campuses." },
               { title: "Fire Fighting", img: "/images/fire_fighting.png", text: "Hydrant, sprinkler, alarm and detection systems ensuring safety and statutory compliance." },
+              { title: "Plumbing & PHE", img: "/images/plumbing.png", text: "Water supply, drainage and public health engineering networks for buildings and campuses." },
+              { title: "HVAC", img: "/images/hvac.png", text: "Central air conditioning, chilled water, ventilation and ducting systems for optimal climate control." },
+              { title: "ELV Works", img: "/services/elv.jpeg", text: "CCTV, access control, fire alarm, PA and structured networking systems for smart, secure buildings." },
               { title: "66/11KV", img: "/images/substation_11kv.png", text: "Substation and high-tension infrastructure, from installation through testing and commissioning." },
               { title: "LT Panels", img: "/images/lt_panels.png", text: "In-house manufactured, CPRI type-tested LT panels built for safety, quality and compliance." },
               { title: "Busways & Rising Main", img: "/images/busways.png", text: "Busduct and rising main systems for efficient, reliable power distribution in high-rise buildings." },
