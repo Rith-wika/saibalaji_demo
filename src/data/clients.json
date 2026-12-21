@@ -25,6 +25,21 @@
     "description": "Real Estate Developers"
   },
   {
+    "name": "Birla Estates",
+    "logo": "/clients/Birla Estates.jpeg",
+    "description": "Real Estate Developers"
+  },
+  {
+    "name": "CtrlS Datacenters",
+    "logo": "/clients/ctrls.jpeg",
+    "description": "Data Centre Services"
+  },
+  {
+    "name": "Disha Habitat",
+    "logo": "/clients/Disha Habitat.jpg",
+    "description": "Real Estate Developers"
+  },
+  {
     "name": "My Home Group",
     "logo": "/clients/Myhome Logo.jpg",
     "description": "Real Estate & Construction"
@@ -33,6 +48,11 @@
     "name": "Honor Homes",
     "logo": "/clients/Honor Homes.jpg",
     "description": "Housing & Development"
+  },
+  {
+    "name": "Reliance Industries",
+    "logo": "/clients/Reliance Industries.png",
+    "description": "Conglomerate"
   },
   {
     "name": "NSL Group",
@@ -147,21 +167,6 @@
   {
     "name": "Terminus Group",
     "logo": "/clients/Terminus.png",
-    "description": "Real Estate Developers"
-  },
-  {
-    "name": "Birla Estates",
-    "logo": "/clients/Birla Estates.jpeg",
-    "description": "Real Estate Developers"
-  },
-  {
-    "name": "CtrlS Datacenters",
-    "logo": "/clients/ctrls.jpeg",
-    "description": "Data Centre Services"
-  },
-  {
-    "name": "Disha Habitat",
-    "logo": "/clients/Disha Habitat.jpg",
     "description": "Real Estate Developers"
   }
 ]

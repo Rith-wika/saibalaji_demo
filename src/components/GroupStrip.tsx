@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 
 const companies = [
-  { name: "Sai Balaji Infra", path: "/about-company" },
+  { name: "Sai Balaji Infra India Private Limited", path: "/about-company" },
   { name: "Sai Balaji MEP LLP", path: "/group-companies/mep-llp" },
   { name: "Sai Balaji Power Control LLP", path: "/group-companies/power-control-llp" },
 ];

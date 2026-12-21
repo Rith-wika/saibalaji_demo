@@ -26,7 +26,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="bg-[#963603] text-primary-foreground">
       <div className="w-full px-4 md:px-10 lg:px-16 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Company Info */}
@@ -94,12 +94,12 @@ const Footer = () => {
               <li className="flex items-start space-x-3 text-sm">
                 <MapPin className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=PLOT+NO.135+SAI+BALAJI+HEIGHTS+LAXMI+NAGAR+MIYAPUR+HYDERABAD"
+                  href="https://www.google.com/maps/search/?api=1&query=Plot+No+135+Sai+Balaji+Heights+Lotus+School+Road+Laxminagar+Miyapur+Hyderabad+500049"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary-foreground/70 hover:text-accent transition-smooth cursor-pointer"
                 >
-                  PLOT NO.135,SAI BALAJI HEIGHTS,LAXMI NAGAR MIYAPUR HYDERABAD
+                  Plot No-135, 1st Floor, Sai Balaji Heights, Lotus School Road, Laxminagar, Miyapur, Hyderabad - Telangana, 500049
                 </a>
               </li>
               <li className="flex items-center space-x-3 text-sm">

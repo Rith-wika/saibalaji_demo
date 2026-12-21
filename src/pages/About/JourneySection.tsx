@@ -37,7 +37,7 @@ const journeyData: JourneyItem[] = [
     {
         year: "2019",
         title: "MEP Diversification",
-        description: "Established Sai Balaji MEP LLP, expanding into comprehensive MEP services, including PHE, HVAC, Fire Fighting and ELV."
+        description: "Established Sai Balaji MEP LLP, expanding into comprehensive MEP services, including Plumbing, HVAC, Fire Fighting and ELV."
     },
     {
         year: "2021",
@@ -75,11 +75,11 @@ const JourneySection = () => {
     return (
         <div className="w-full max-w- mx-auto py-10 relative">
             {/* Desktop Snake Layout */}
-            <div className="hidden lg:block relative h-[700px] w-full mt-10">
+            <div className="hidden lg:block relative h-[900px] w-full mt-10">
                 {/* SVG Connecting Line */}
                 <svg
                     className="absolute inset-0 w-full h-full z-0 pointer-events-none"
-                    viewBox="0 0 100 700"
+                    viewBox="0 0 100 900"
                     preserveAspectRatio="none"
                 >
                     <defs>
@@ -91,7 +91,7 @@ const JourneySection = () => {
 
                     {/* Background Trace */}
                     <path
-                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 89 500"
+                        d="M 13 110 L 87 110 C 99 110 99 380 87 380 L 13 380 C 1 380 1 650 13 650 L 87 650"
                         fill="none"
                         stroke="hsl(var(--muted-foreground) / 0.2)"
                         vectorEffect="non-scaling-stroke"
@@ -103,7 +103,7 @@ const JourneySection = () => {
                         initial={{ pathLength: 0 }}
                         whileInView={{ pathLength: 1 }}
                         transition={{ duration: 4, ease: "easeInOut" }}
-                        d="M 10 100 L 89 100 C 95 100 95 300 89 300 L 10 300 C 5 300 5 500 10 500 L 89 500"
+                        d="M 13 110 L 87 110 C 99 110 99 380 87 380 L 13 380 C 1 380 1 650 13 650 L 87 650"
                         fill="none"
                         stroke="hsl(var(--accent))"
                         vectorEffect="non-scaling-stroke"
@@ -113,22 +113,22 @@ const JourneySection = () => {
 
                 {/* Nodes Container */}
                 {/* Row 1 */}
-                <JourneyNode item={journeyData[0]} x="10%" y="100px" delay={0.2} />
-                <JourneyNode item={journeyData[1]} x="36%" y="100px" delay={0.4} />
-                <JourneyNode item={journeyData[2]} x="62%" y="100px" delay={0.6} />
-                <JourneyNode item={journeyData[3]} x="89%" y="100px" delay={0.8} />
+                <JourneyNode item={journeyData[0]} x="13%" y="110px" delay={0.2} />
+                <JourneyNode item={journeyData[1]} x="37.7%" y="110px" delay={0.4} />
+                <JourneyNode item={journeyData[2]} x="62.3%" y="110px" delay={0.6} />
+                <JourneyNode item={journeyData[3]} x="87%" y="110px" delay={0.8} />
 
                 {/* Row 2 */}
-                <JourneyNode item={journeyData[4]} x="89%" y="300px" delay={1.0} />
-                <JourneyNode item={journeyData[5]} x="62%" y="300px" delay={1.2} />
-                <JourneyNode item={journeyData[6]} x="36%" y="300px" delay={1.4} />
-                <JourneyNode item={journeyData[7]} x="10%" y="300px" delay={1.6} />
+                <JourneyNode item={journeyData[4]} x="87%" y="380px" delay={1.0} />
+                <JourneyNode item={journeyData[5]} x="62.3%" y="380px" delay={1.2} />
+                <JourneyNode item={journeyData[6]} x="37.7%" y="380px" delay={1.4} />
+                <JourneyNode item={journeyData[7]} x="13%" y="380px" delay={1.6} />
 
                 {/* Row 3 */}
-                <JourneyNode item={journeyData[8]} x="10%" y="500px" delay={1.8} />
-                <JourneyNode item={journeyData[9]} x="36%" y="500px" delay={2.0} />
-                <JourneyNode item={journeyData[10]} x="62%" y="500px" delay={2.2} />
-                <JourneyNode item={journeyData[11]} x="89%" y="500px" delay={2.4} />
+                <JourneyNode item={journeyData[8]} x="13%" y="650px" delay={1.8} />
+                <JourneyNode item={journeyData[9]} x="37.7%" y="650px" delay={2.0} />
+                <JourneyNode item={journeyData[10]} x="62.3%" y="650px" delay={2.2} />
+                <JourneyNode item={journeyData[11]} x="87%" y="650px" delay={2.4} />
             </div>
 
             {/* Mobile Vertical Layout */}
@@ -174,19 +174,10 @@ const JourneyNode = ({ item, x, y, delay }: { item: JourneyItem, x: string, y: s
                     <span className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">{item.year}</span>
                 </div>
 
-                {/* Always visible label below */}
-                <div className="absolute top-24 left-1/2 -translate-x-1/2 whitespace-nowrap text-center pointer-events-none">
-                    <h3 className="text-sm font-bold text-primary/80 group-hover:text-primary transition-colors">{item.title}</h3>
-                </div>
-
-                {/* Hover Popover Box */}
-                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-72 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 z-50 pointer-events-none">
-                    <div className="bg-popover text-popover-foreground p-4 rounded-xl shadow-xl border border-border relative">
-                        <h4 className="font-bold text-accent mb-1">{item.title} ({item.year})</h4>
-                        <p className="text-sm leading-relaxed text-muted-foreground">{item.description}</p>
-                        {/* Arrown */}
-                        <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-1.5 border-8 border-transparent border-t-popover" />
-                    </div>
+                {/* Title and what that year was special for, always visible below the year */}
+                <div className="absolute top-[5.5rem] left-1/2 -translate-x-1/2 w-52 text-center pointer-events-none">
+                    <h3 className="text-sm font-bold text-primary group-hover:text-accent transition-colors">{item.title}</h3>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{item.description}</p>
                 </div>
             </motion.div>
         </div>

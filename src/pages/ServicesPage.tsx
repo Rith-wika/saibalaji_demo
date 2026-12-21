@@ -197,7 +197,7 @@ const ServicesPage = () => {
       filterValue: "Electrical",
       points: [
         "HT & LT Electrical Works",
-        "Internal & External Electrification",
+        "Electrification",
         "Transformer, DG & UPS installations",
         "Cable laying, tray works & terminations",
         "Earthing & Lightning Protection Systems",
@@ -207,7 +207,7 @@ const ServicesPage = () => {
     },
     {
       id: "plumbing-phe",
-      title: "Plumbing & Public Health Engineering (PHE)",
+      title: "Plumbing",
       filterValue: "Plumbing",
       points: [
         "Internal & external plumbing systems",

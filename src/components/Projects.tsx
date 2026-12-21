@@ -78,7 +78,7 @@ const Projects = () => {
   const availableServices = [
     "all",
     "Electrical",
-    "Plumbing & Public Health Engineering",
+    "Plumbing",
     "Fire Fighting Systems",
     "HVAC"
   ];
@@ -145,17 +145,6 @@ const Projects = () => {
             alt={project.title}
             className="w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700"
           />
-          <div className="absolute top-4 right-4 flex flex-col gap-2 items-end">
-            <Badge className="bg-accent text-accent-foreground shadow-glow">
-              {project.category}
-            </Badge>
-            {/* Map through services array */}
-            {project.services?.map((service, i) => (
-              <Badge key={i} variant="secondary" className="backdrop-blur-md bg-white/80">
-                {service}
-              </Badge>
-            ))}
-          </div>
         </div>
         <CardHeader>
           <CardTitle className="text-xl font-bold group-hover:text-accent transition-smooth">

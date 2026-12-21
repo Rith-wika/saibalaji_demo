@@ -178,7 +178,7 @@ const clients = [
     ["Aparna", "Aparna Logo.png"], ["Godrej Properties", "Godrej Properties.jfif"], ["My Home", "Myhome Logo.jpg"],
     ["Indiabulls", "indiabulls-logo.png"], ["BSCPL", "BSCPL logo.jpeg"], ["Brigade", "Brigade_Group_Logo.jpeg"],
     ["Honer Homes", "Honor Homes.jpg"], ["House of Hiranandani", "Hiranandani Group Logo.jpeg"], ["Phoenix Mills Group", "Phoenix Mills.jpg"],
-    ["IVRCL", "IVRCL Logo.jpg"], 
+    ["IVRCL", "IVRCL Logo.jpg"],
     ["Maytas", "Maytas-Logo.jpg"], ["Pooja Crafted Homes", "Pooja Crafted Homes Logo.jpg"], ["Lodha", "Lodha---New-LOgo.png"],
     ["IL&FS", "ilfs lOgo.jpg"], ["Mahindra Lifespaces", "Mahindra Life spaces Logo.jpg"], ["Chidrupi Towers", "Chidrupi Towers.png"],
 ];
@@ -309,31 +309,9 @@ const SaiBalajiPowerControl = () => {
                 </div>
             </section>
 
-            {/* Journey */}
-            <section className="py-20 bg-secondary/30">
-                <div className="container mx-auto px-4">
-                    <SectionTitle title="Our Humble Journey" />
-                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 max-w-6xl mx-auto">
-                        {[
-                            ["2006", "Started Sai Balaji Technologies as Electrical Contractor"],
-                            ["2011", "Registered as Sai Balaji Infra India Pvt Ltd"],
-                            ["2019", "Added Plumbing and Fire Fighting & Alarm contracting services"],
-                            ["2019", "Started Sai Balaji MEP LLP for Electrical Turnkey Services"],
-                            ["2024", "Started Sai Balaji Power Controls LLP for manufacturing LV Panels, Cable Trays, Bus Ways"],
-                            ["2025", "Tested at CPRI for 70 kA short circuit, IP65 and temperature rise as per IEC 61439"],
-                        ].map(([year, text], i) => (
-                            <motion.div key={i} {...fadeUp} transition={{ duration: 0.5, delay: i * 0.08 }} className="bg-white rounded-xl border-t-4 border-accent p-5 shadow-sm">
-                                <div className="text-2xl font-bold text-accent mb-2">{year}</div>
-                                <p className="text-sm text-muted-foreground leading-relaxed">{text}</p>
-                            </motion.div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
             {/* Vision, Mission, Philosophy, Quality */}
             <section className="py-24 container mx-auto px-4">
-                <SectionTitle title="Vision, Mission & Philosophy" subtitle="The principles behind every panel we build." />
+                {/* <SectionTitle title="Vision, Mission & Philosophy" subtitle="The principles behind every panel we build." /> */}
                 <div className="grid md:grid-cols-2 gap-8">
                     {pillars.map((p, i) => (
                         <motion.div key={p.title} {...fadeUp} transition={{ duration: 0.6, delay: i * 0.1 }}>

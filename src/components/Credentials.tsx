@@ -30,6 +30,14 @@ const achievementImages: CredentialImage[] = [
     { id: 7, src: "/achievements/prestiagegroup.png", alt: "Appreciation - Prestige Group", title: "Appreciation - Prestige Group" },
     { id: 8, src: "/achievements/citation1.png", alt: "Citation Award", title: "Citation Award" },
     { id: 9, src: "/achievements/citation2.png", alt: "Citation Award", title: "Citation Award" },
+    { id: 10, src: "/achievements/prestige-nautilus-worli-appreciation.jpg", alt: "Certificate of Appreciation - Prestige Nautilus, Worli", title: "Certificate of Appreciation - Prestige Nautilus, Worli" },
+    { id: 11, src: "/achievements/prestige-siesta-jasdan-classic-citation.jpg", alt: "Citation - Prestige Siesta & Jasdan Classic", title: "Citation - Prestige Siesta & Jasdan Classic" },
+    { id: 12, src: "/achievements/prestige-beverly-hills-citation.jpg", alt: "Citation - Prestige Beverly Hills", title: "Citation - Prestige Beverly Hills" },
+    { id: 13, src: "/achievements/prestige-sky-tech-citation.jpg", alt: "Citation - Prestige Sky Tech", title: "Citation - Prestige Sky Tech" },
+    { id: 14, src: "/achievements/prestige-phoenix-citation.jpg", alt: "Citation - Prestige Phoenix", title: "Citation - Prestige Phoenix" },
+    { id: 15, src: "/achievements/prestige-park-square-citation.jpg", alt: "Citation - Prestige Park Square", title: "Citation - Prestige Park Square" },
+    { id: 16, src: "/achievements/prestige-fair-field-citation.jpg", alt: "Citation - Prestige Fair Field", title: "Citation - Prestige Fair Field" },
+    { id: 17, src: "/achievements/prestige-primrose-hills-citation.jpg", alt: "Citation - Prestige Primrose Hills", title: "Citation - Prestige Primrose Hills" },
 ];
 
 // Reusable Image Grid Component

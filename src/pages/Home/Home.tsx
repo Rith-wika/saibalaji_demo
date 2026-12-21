@@ -135,7 +135,7 @@ const Home = () => {
             {/* Section 2: Branch Locations */}
             <div className="text-center max-w-6xl mx-auto">
               <Reveal>
-                <h2 className="text-3xl font-bold text-foreground mb-3">Our Branch Presence</h2>
+                <h2 className="text-3xl font-bold text-foreground mb-3">Our Presence</h2>
                 <p className="text-muted-foreground mb-12 text-lg">
                   Strategically located to serve projects across India
                 </p>

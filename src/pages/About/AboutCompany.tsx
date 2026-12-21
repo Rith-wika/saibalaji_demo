@@ -1,27 +1,10 @@
-import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from "@/components/ui/carousel";
 import { Card, CardContent } from "@/components/ui/card";
-import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, ChevronLeft, ChevronRight, Repeat, Factory, Wrench, Handshake, MapPin } from "lucide-react";
+import { BadgeCheck, ShieldCheck, Clock, TrendingUp, Lightbulb, CheckCircle2, Award, Repeat, Factory, Wrench, Handshake, MapPin } from "lucide-react";
 import CountUp from "@/components/motion/CountUp";
 import { PageHero } from "@/components/PageHero";
 
 const AboutCompany = () => {
-    const [api, setApi] = useState<CarouselApi>();
-    const [current, setCurrent] = useState(0);
-
-    useEffect(() => {
-        if (!api) return;
-        const onSelect = () => setCurrent(api.selectedScrollSnap());
-        onSelect();
-        api.on('select', onSelect);
-        const timer = setInterval(() => api.scrollNext(), 8000);
-        return () => {
-            clearInterval(timer);
-            api.off('select', onSelect);
-        };
-    }, [api]);
-
     const segments = [
         "Residential High-Rise Projects",
         "Commercial & Corporate Buildings",
@@ -63,11 +46,12 @@ const AboutCompany = () => {
     ];
 
     const expertise = [
-        "Electrical Installations (Internal, External & ELV Systems)",
+        "Electrical Installations (LT & HT)",
         "Substations 11KV, 33/11KV & 66/11KV – AIS, GIS & Hybrid",
         "Fire Fighting & Life Safety Solutions",
-        "Plumbing, Sanitary, HTP, WTP Works",
-        "HVAC & Basement Ventilation Systems"
+        "Plumbing, Sanitary, STP, WTP Works",
+        "HVAC & Basement Ventilation Systems",
+        "ELV/ Low Current Systems"
     ];
 
     const benefits = [
@@ -79,14 +63,14 @@ const AboutCompany = () => {
 
     const messages = [
         {
-            title: "MESSAGE FROM THE MANAGING DIRECTOR",
-            name: "Ramaprabhu",
+            heading: "From the Managing Director's Desk",
+            name: "A. Ramaprabhu",
             role: "Managing Director",
             image: "/persons/ramaprabhu.jpg",
             paragraphs: (
                 <>
                     <p className="text-base">
-                        It is a privilege to introduce <span className="font-semibold text-foreground">Sai Balaji Infra (India) Pvt. Ltd.</span>, a company built over <span className="font-semibold text-accent">24 years</span> on trust, quality, and committed teamwork. Our growth has been driven by continuous improvement, disciplined execution, and long-standing relationships with our clients and partners.
+                        It is a privilege to introduce <span className="font-semibold text-foreground">Sai Balaji Infra (India) Pvt. Ltd.</span>, a company built on trust, quality, and committed teamwork. Our growth has been driven by continuous improvement, disciplined execution, and long-standing relationships with our clients and partners.
                     </p>
                     <p className="text-base">
                         Our strength lies in our dedicated team, whose professionalism supports our core values of quality, timely delivery, safety, and transparency. These principles guide every decision we make and define the way we approach each project.
@@ -98,8 +82,8 @@ const AboutCompany = () => {
             ),
         },
         {
-            title: "MESSAGE FROM THE EXECUTIVE DIRECTOR",
-            name: "Purshottam",
+            heading: "From the Executive Director's Desk",
+            name: "A. Purushottamu",
             role: "Executive Director",
             image: "/persons/purshottamu.jpg",
             paragraphs: (
@@ -157,125 +141,47 @@ const AboutCompany = () => {
                 </div>
             </section>
 
-            {/* Managing Director's Message */}
+            {/* Leadership notes: side by side, equal height, photo inside each card */}
             <section className="py-20 bg-gradient-to-br from-slate-50 to-white relative overflow-hidden">
-                {/* Decorative Background Elements */}
                 <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl" />
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
 
                 <div className="container mx-auto px-4 relative z-10">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.6 }}
-                        className="max-w-6xl mx-auto"
-                    >
-                        <Carousel setApi={setApi} opts={{ loop: true }} className="w-full">
-                            <CarouselContent>
-                                {messages.map((m) => (
-                                    <CarouselItem key={m.title}>
-                                        <div className="px-1 pb-10">
-                                            {/* Section Title */}
-                                            <div className="text-center mb-12">
-                                                <h2 className="text-2xl md:text-3xl font-bold mb-3 font-heading text-foreground">
-                                                    {m.title}
-                                                </h2>
-                                                <div className="w-24 h-1 bg-accent mx-auto rounded-full" />
-                                            </div>
-
-                                            {/* Content Grid */}
-                                            <div className="grid lg:grid-cols-5 gap-12 items-center">
-                                                {/* Photo */}
-                                                <div className="lg:col-span-2 max-w-md mx-auto w-full">
-                                                    <div className="relative group">
-                                                        <div className="absolute -inset-4 bg-gradient-to-br from-accent/20 to-primary/20 rounded-2xl blur-xl group-hover:blur-2xl transition-all duration-500" />
-                                                        <div className="relative bg-white p-2 rounded-2xl shadow-xl">
-                                                            <img
-                                                                src={m.image}
-                                                                alt={m.role}
-                                                                className="w-auto max-w-full h-auto max-h-[26rem] mx-auto rounded-xl block"
-                                                            />
-                                                            <div className="mt-2 bg-white p-4 rounded-lg border border-accent/20 text-center">
-                                                                <h3 className="font-bold text-lg text-foreground">{m.name}</h3>
-                                                                <p className="text-sm text-accent font-semibold">{m.role}</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-
-                                                {/* Message Content */}
-                                                <div className="lg:col-span-3">
-                                                    <div className="relative">
-                                                        <div className="absolute -top-4 -left-2 text-6xl text-accent/20 font-serif leading-none">"</div>
-
-                                                        <div className="bg-white rounded-2xl p-8 shadow-lg border-l-4 border-accent relative">
-                                                            <div className="space-y-4 text-gray-700 leading-relaxed">
-                                                                {m.paragraphs}
-                                                            </div>
-
-                                                            {/* Signature Section */}
-                                                            <div className="mt-8 pt-6 border-t border-gray-200">
-                                                                <div className="flex items-end justify-between">
-                                                                    <div>
-                                                                        <div className="font-heading text-xl font-bold tracking-wide text-primary">
-                                                                            {m.name}
-                                                                        </div>
-                                                                        <div className="w-10 h-0.5 bg-accent my-2 rounded-full" />
-                                                                        <p className="text-sm text-muted-foreground font-semibold tracking-wide">
-                                                                            {m.role}
-                                                                        </p>
-                                                                    </div>
-                                                                    <div className="hidden sm:block">
-                                                                        <div className="w-16 h-16 rounded-full bg-accent/10 flex items-center justify-center">
-                                                                            <Award className="w-8 h-8 text-accent" />
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-
-                                                        <div className="absolute -bottom-8 -right-2 text-6xl text-accent/20 font-serif leading-none">"</div>
-                                                    </div>
-                                                </div>
-                                            </div>
+                    <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-10 items-stretch">
+                        {messages.map((m) => (
+                            <motion.div
+                                key={m.role}
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.6 }}
+                                className="h-full"
+                            >
+                                <div className="h-full flex flex-col bg-white rounded-2xl shadow-lg border border-gray-100 border-t-4 border-t-accent overflow-hidden">
+                                    {/* Header: photo + name + role */}
+                                    <div className="flex items-center gap-5 p-6 md:p-8 bg-secondary/5 border-b border-gray-100">
+                                        <img
+                                            src={m.image}
+                                            alt={m.name}
+                                            className="w-24 h-28 md:w-28 md:h-32 shrink-0 object-cover object-top rounded-xl shadow-md ring-2 ring-white"
+                                        />
+                                        <div>
+                                            <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-1">{m.heading}</p>
+                                            <h3 className="font-heading text-2xl font-bold text-primary leading-tight">{m.name}</h3>
+                                            <div className="w-10 h-0.5 bg-accent my-2 rounded-full" />
+                                            <p className="text-sm text-muted-foreground font-semibold tracking-wide">{m.role}</p>
                                         </div>
-                                    </CarouselItem>
-                                ))}
-                            </CarouselContent>
-                        </Carousel>
+                                    </div>
 
-                        {/* Carousel Controls */}
-                        <div className="flex items-center justify-center gap-4 mt-2">
-                            <button
-                                type="button"
-                                aria-label="Previous message"
-                                onClick={() => api?.scrollPrev()}
-                                className="w-10 h-10 rounded-full border border-accent/40 bg-white text-accent flex items-center justify-center hover:bg-accent hover:text-white transition-colors shadow-sm"
-                            >
-                                <ChevronLeft className="w-5 h-5" />
-                            </button>
-                            <div className="flex items-center gap-2">
-                                {messages.map((m, i) => (
-                                    <button
-                                        key={m.role}
-                                        type="button"
-                                        aria-label={`Show message from the ${m.role}`}
-                                        onClick={() => api?.scrollTo(i)}
-                                        className={`h-2.5 rounded-full transition-all ${current === i ? "w-8 bg-accent" : "w-2.5 bg-gray-300 hover:bg-gray-400"}`}
-                                    />
-                                ))}
-                            </div>
-                            <button
-                                type="button"
-                                aria-label="Next message"
-                                onClick={() => api?.scrollNext()}
-                                className="w-10 h-10 rounded-full border border-accent/40 bg-white text-accent flex items-center justify-center hover:bg-accent hover:text-white transition-colors shadow-sm"
-                            >
-                                <ChevronRight className="w-5 h-5" />
-                            </button>
-                        </div>
-                    </motion.div>
+                                    {/* Message text */}
+                                    <div className="relative flex-1 p-6 md:p-8">
+                                        <div className="absolute top-2 left-4 text-6xl text-accent/20 font-serif leading-none select-none">&ldquo;</div>
+                                        <div className="relative space-y-4 text-gray-700 leading-relaxed">{m.paragraphs}</div>
+                                    </div>
+                                </div>
+                            </motion.div>
+                        ))}
+                    </div>
                 </div>
             </section>
 

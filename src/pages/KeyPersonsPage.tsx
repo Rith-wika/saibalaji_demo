@@ -6,14 +6,14 @@ import keypersonsImage from "@/assets/key-persons.jpg";
 const KeyPersonsPage = () => {
   const keyPersons = [
     {
-      name: "Mr. A.Ramaprabhu",
+      name: "Mr. A. Ramaprabhu",
       position: "Managing Director",
       image: "/persons/ramaprabhu.jpg",
       mail: "ramaprabhu@saibalajiinfra.com",
       phone: "+91 9848246533",
     },
     {
-      name: "Mr. A.Purshottam",
+      name: "Mr. A. Purushottamu",
       position: "Executive Director",
       image: "/persons/purshottamu.jpg",
       mail: "purushottamu@saibalajiinfra.com",
@@ -115,7 +115,7 @@ const KeyPersonsPage = () => {
       name: "Ms. Dodla Sharada",
       position: "Accounts Executive",
       image: "/persons/Dodla%20Sharada.jpg",
-      mail: "",
+      mail: "sharadha@saibalajiinfra.com",
       phone: "+91 83094 14489",
     },
   ];

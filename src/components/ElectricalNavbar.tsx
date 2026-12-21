@@ -5,33 +5,25 @@ import { Link, useLocation } from "react-router-dom";
 import { ShieldCheck, Award } from "lucide-react";
 
 const navItems = [
-  { label: "About Us", path: "#" }, // Will also have dropdown
-  // { label: "Group Companies", path: "#" }, // Will also have dropdown
-  { label: "Sai Balaji MEP LLP", path: "/group-companies/mep-llp" },
-  { label: "Sai Balaji Power Control LLP", path: "/group-companies/power-control-llp" },
+  { label: "About Us", path: "#" },
   { label: "Products", path: "/products" },
   { label: "Services", path: "/services" },
   { label: "Projects", path: "/projects" },
-  // { label: "Credentials", path: "/credentials" },
-  // { label: "Key Persons", path: "/key-persons" },
-  // { label: "Gallery", path: "/gallery" },
-
   { label: "Contact", path: "/contact" },
 ];
 
-const aboutDropdownItems = [
-  { label: "About Company", path: "/about-company" },
-  { label: "Our Story", path: "/our-story" },
-  { label: "Client List", path: "/client-list" },
-  { label: "Credentials", path: "/credentials" },
-  { label: "Key Persons", path: "/key-persons" },
-  { label: "Gallery", path: "/gallery" },
-];
-
-const groupCompaniesDropdownItems = [
-  { label: "Sai Balaji MEP LLP", path: "/group-companies/mep-llp" },
-  { label: "Sai Balaji Power Control LLP", path: "/group-companies/power-control-llp" },
-];
+// Dropdown (sub-menu) entries. Only About Us has one; the group-company pages
+// (Sai Balaji MEP LLP / Power Controls LLP) are reached from their logos in the header.
+const dropdowns: Record<string, { label: string; path: string }[]> = {
+  "About Us": [
+    { label: "About Company", path: "/about-company" },
+    { label: "Our Story", path: "/our-story" },
+    { label: "Client List", path: "/client-list" },
+    { label: "Credentials", path: "/credentials" },
+    { label: "Key Persons", path: "/key-persons" },
+    { label: "Gallery", path: "/gallery" },
+  ],
+};
 
 function SplitChars({ text }: { text: string }) {
   return (
@@ -58,8 +50,7 @@ const ElectricalNavbar: React.FC = () => {
   // Removed isScrolled state as navbar is now always white
 
   // New state for Mobile About Us toggle
-  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
-  const [mobileGroupOpen, setMobileGroupOpen] = useState(false);
+  const [mobileOpenMenu, setMobileOpenMenu] = useState<string | null>(null);
 
   // hover geometry state
   const [hoverActive, setHoverActive] = useState(false);
@@ -214,20 +205,20 @@ const ElectricalNavbar: React.FC = () => {
               </div>
 
               {/* Nav Items Container */}
-              <div className="flex flex-wrap items-center justify-between gap-1 py-0 relative z-20">
+              <div className="flex w-full items-stretch justify-start py-1 relative z-20">
                 {navItems.map((item) => {
                   const active = isActive(item.path);
 
-                  if (item.label === "About Us") {
-                    const anySubItemActive = aboutDropdownItems.some(sub => isActive(sub.path));
-                    const isAboutActive = active || anySubItemActive;
+                  const subItems = dropdowns[item.label];
+                  if (subItems) {
+                    const isParentActive = active || subItems.some(sub => isActive(sub.path));
                     return (
-                      <div key={item.path} className="relative group h-full flex items-center">
+                      <div key={item.label} className="relative group flex-1 max-w-[9.5rem] flex items-center justify-center">
                         <Link
                           to={item.path}
                           onMouseEnter={(e) => handleMouseEnter(e)}
                           onMouseLeave={handleMouseLeave}
-                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${isAboutActive
+                          className={`electric-link block flex-1 w-full max-w-[9.5rem] text-center text-[13px] 2xl:text-sm font-bold uppercase tracking-wider whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-2.5 rounded-md transition-colors ${isParentActive
                             ? 'text-accent bg-accent/10 hover:bg-accent/20'
                             : hoverActive
                               ? 'text-black hover:bg-secondary/50'
@@ -239,67 +230,20 @@ const ElectricalNavbar: React.FC = () => {
                         </Link>
 
                         {/* Hover Dropdown */}
-                        <div className="absolute top-full text-left left-0 pt-2 w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
+                        <div className="absolute top-full text-left left-1/2 -translate-x-1/2 pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
                           <div className="bg-white rounded-md shadow-xl border border-primary/10 py-1 flex flex-col overflow-hidden">
-                            {aboutDropdownItems.map((subItem) => {
-                              const subActive = isActive(subItem.path);
-                              return (
-                                <Link
-                                  key={subItem.path}
-                                  to={subItem.path}
-                                  className={`block px-4 py-2 text-sm transition-colors ${subActive
-                                    ? 'text-accent bg-accent/5 font-medium'
-                                    : 'text-black/80 hover:text-accent hover:bg-accent/5'
-                                    }`}
-                                >
-                                  {subItem.label}
-                                </Link>
-                              );
-                            })}
-                          </div>
-                        </div>
-                      </div>
-                    );
-                  }
-
-                  if (item.label === "Group Companies") {
-                    const anySubItemActive = groupCompaniesDropdownItems.some(sub => isActive(sub.path));
-                    const isGroupActive = active || anySubItemActive;
-                    return (
-                      <div key={item.path} className="relative group h-full flex items-center">
-                        <Link
-                          to={item.path}
-                          onMouseEnter={(e) => handleMouseEnter(e)}
-                          onMouseLeave={handleMouseLeave}
-                          className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${isGroupActive
-                            ? 'text-accent bg-accent/10 hover:bg-accent/20'
-                            : hoverActive
-                              ? 'text-black hover:bg-secondary/50'
-                              : 'text-black hover:bg-black/5'
-                            }`}
-                        >
-                          <span className="electric-bg" aria-hidden />
-                          <SplitChars text={item.label} />
-                        </Link>
-
-                        {/* Hover Dropdown */}
-                        <div className="absolute top-full left-0 pt-2 w-56 text-left opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
-                          <div className="bg-white rounded-md shadow-xl border border-primary/10 py-1 flex flex-col overflow-hidden">
-                            {groupCompaniesDropdownItems.map((subItem) => {
-                              const subActive = isActive(subItem.path);
-                              return (
-                                <Link
-                                  key={subItem.path}
-                                  to={subItem.path}
-                                  className={`block px-4 py-2 text-sm transition-colors ${subActive
-                                    ? 'text-accent bg-accent/5 font-medium'
-                                    : 'text-black/80 hover:text-accent hover:bg-accent/5'
-                                    }`}
-                                >
-                                  {subItem.label}
-                                </Link>
-                              );
-                            })}
+                            {subItems.map((subItem) => (
+                              <Link
+                                key={subItem.path}
+                                to={subItem.path}
+                                className={`block px-4 py-2 text-sm transition-colors ${isActive(subItem.path)
+                                  ? 'text-accent bg-accent/5 font-medium'
+                                  : 'text-black/80 hover:text-accent hover:bg-accent/5'
+                                  }`}
+                              >
+                                {subItem.label}
+                              </Link>
+                            ))}
                           </div>
                         </div>
                       </div>
@@ -312,7 +256,7 @@ const ElectricalNavbar: React.FC = () => {
                       to={item.path}
                       onMouseEnter={(e) => handleMouseEnter(e)}
                       onMouseLeave={handleMouseLeave}
-                      className={`electric-link shrink-0 text-[13px] 2xl:text-sm font-bold uppercase tracking-normal 2xl:tracking-wide whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-1 rounded-md transition-colors ${active
+                      className={`electric-link block flex-1 w-full max-w-[9.5rem] text-center text-[13px] 2xl:text-sm font-bold uppercase tracking-wider whitespace-nowrap relative px-2 xl:px-3 2xl:px-4 py-2.5 rounded-md transition-colors ${active
                         ? 'text-accent bg-accent/10 hover:bg-accent/20'
                         : hoverActive
                           ? 'text-black hover:bg-secondary/50'
@@ -338,23 +282,23 @@ const ElectricalNavbar: React.FC = () => {
               const active = isActive(item.path);
               const textColor = 'text-black';
 
-              // Special handling for About Us in mobile menu (Accordion Style)
-              if (item.label === "About Us") {
+              const subItems = dropdowns[item.label];
+              if (subItems) {
+                const expanded = mobileOpenMenu === item.label;
                 return (
-                  <div key={item.path} className="space-y-1">
+                  <div key={item.label} className="space-y-1">
                     <div className="flex items-center justify-between pr-4 bg-gray-50 rounded-lg">
                       <Link
                         to={item.path}
                         onClick={() => setOpen(false)}
-                        className={`px-4 py-3 rounded-lg transition-colors block font-semibold flex-1 ${active
-                          ? 'text-accent'
-                          : textColor
-                          }`}
+                        className={`px-4 py-3 rounded-lg transition-colors block font-semibold flex-1 ${active ? 'text-accent' : textColor}`}
                       >
                         {item.label}
                       </Link>
                       <button
-                        onClick={() => setMobileAboutOpen(!mobileAboutOpen)}
+                        type="button"
+                        aria-label={`Toggle ${item.label} menu`}
+                        onClick={() => setMobileOpenMenu(expanded ? null : item.label)}
                         className={`p-3 rounded-md transition-all ${textColor}`}
                       >
                         <svg
@@ -367,80 +311,21 @@ const ElectricalNavbar: React.FC = () => {
                           strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
-                          className={`transition-transform duration-300 ${mobileAboutOpen ? 'rotate-180' : ''}`}
+                          className={`transition-transform duration-300 ${expanded ? 'rotate-180' : ''}`}
                         >
                           <path d="m6 9 6 6 6-6" />
                         </svg>
                       </button>
                     </div>
 
-                    {mobileAboutOpen && (
+                    {expanded && (
                       <div className="pl-4 space-y-1 bg-white mx-2 py-1 border-l-2 border-accent/20">
-                        {aboutDropdownItems.map((sub) => (
+                        {subItems.map((sub) => (
                           <Link
                             key={sub.path}
                             to={sub.path}
                             onClick={() => setOpen(false)}
-                            className={`pl-4 py-2 rounded-md transition-colors block text-sm ${isActive(sub.path)
-                              ? 'text-accent font-medium'
-                              : 'text-black/70 hover:text-black'
-                              }`}
-                          >
-                            {sub.label}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                );
-              }
-
-              if (item.label === "Group Companies") {
-                return (
-                  <div key={item.path} className="space-y-1">
-                    <div className="flex items-center justify-between pr-4 bg-gray-50 rounded-lg">
-                      <Link
-                        to={item.path}
-                        onClick={() => setOpen(false)}
-                        className={`px-4 py-3 rounded-lg transition-colors block font-semibold flex-1 ${active
-                          ? 'text-accent'
-                          : textColor
-                          }`}
-                      >
-                        {item.label}
-                      </Link>
-                      <button
-                        onClick={() => setMobileGroupOpen(!mobileGroupOpen)}
-                        className={`p-3 rounded-md transition-all ${textColor}`}
-                      >
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width="20"
-                          height="20"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          className={`transition-transform duration-300 ${mobileGroupOpen ? 'rotate-180' : ''}`}
-                        >
-                          <path d="m6 9 6 6 6-6" />
-                        </svg>
-                      </button>
-                    </div>
-
-                    {mobileGroupOpen && (
-                      <div className="pl-4 space-y-1 bg-white mx-2 py-1 border-l-2 border-accent/20">
-                        {groupCompaniesDropdownItems.map((sub) => (
-                          <Link
-                            key={sub.path}
-                            to={sub.path}
-                            onClick={() => setOpen(false)}
-                            className={`pl-4 py-2 rounded-md transition-colors block text-sm ${isActive(sub.path)
-                              ? 'text-accent font-medium'
-                              : 'text-black/70 hover:text-black'
-                              }`}
+                            className={`pl-4 py-2 rounded-md transition-colors block text-sm ${isActive(sub.path) ? 'text-accent font-medium' : 'text-black/70 hover:text-black'}`}
                           >
                             {sub.label}
                           </Link>

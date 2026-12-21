@@ -29,7 +29,7 @@ const Contact = () => {
     {
       icon: MapPin,
       title: "Visit Us",
-      content: "SAI BALAJI INFRA INDIA PVT LTD, LAXMI NAGAR, MIYAPUR, HYDERABAD.",
+      content: "Sai Balaji Infra India Pvt Ltd, Plot No-135, 1st Floor, Sai Balaji Heights, Lotus School Road, Laxminagar, Miyapur, Hyderabad - Telangana, 500049",
     },
     {
       icon: Phone,
@@ -147,7 +147,7 @@ const Contact = () => {
                     </div>
                     <Button
                       type="submit"
-                      className="w-full bg-gradient-accent hover:shadow-glow transition-spring text-lg py-6"
+                      className="w-full bg-accent text-accent-foreground hover:bg-accent/90 hover:shadow-glow transition-spring text-lg py-6 font-semibold"
                     >
                       Send Message
                     </Button>

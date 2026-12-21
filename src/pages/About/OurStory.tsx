@@ -1,18 +1,9 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { Award, Users, Target, TrendingUp } from "lucide-react";
 import ourStoryImage from "@/assets/our-story.jpg";
 import JourneySection from "./JourneySection";
-import ExcellenceTimeline from "./ExcellenceTimeline";
 
 const OurStory = () => {
-  const stats = [
-    { icon: Award, value: "40+", label: "Years Experience" },
-    { icon: Users, value: "500+", label: "Expert Team" },
-    { icon: Target, value: "1000+", label: "Projects Completed" },
-    { icon: TrendingUp, value: "98%", label: "Client Satisfaction" },
-  ];
-
   return (
     <div className="min-h-screen ">
       {/* Header */}
@@ -54,17 +45,15 @@ const OurStory = () => {
         </div>
       </section>
 
-      {/* 24 Years of Excellence */}
+      {/* Capabilities */}
       <section className="py-20 bg-gray-50">
         <div className="w-full px-4 md:px-10 lg:px-16">
-          <ExcellenceTimeline />
-
           {/* Capability cards (MEP-style) */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { title: "Electrical", img: "/images/electrical.png", text: "HT/LT installations, transformers and power distribution systems for industrial and commercial needs." },
               { title: "Fire Fighting", img: "/images/fire_fighting.png", text: "Hydrant, sprinkler, alarm and detection systems ensuring safety and statutory compliance." },
-              { title: "Plumbing & PHE", img: "/images/plumbing.png", text: "Water supply, drainage and public health engineering networks for buildings and campuses." },
+              { title: "Plumbing", img: "/images/plumbing.png", text: "Water supply and drainage networks for buildings and campuses." },
               { title: "HVAC", img: "/images/hvac.png", text: "Central air conditioning, chilled water, ventilation and ducting systems for optimal climate control." },
               { title: "ELV Works", img: "/services/elv.jpeg", text: "CCTV, access control, fire alarm, PA and structured networking systems for smart, secure buildings." },
               { title: "66/11KV", img: "/images/substation_11kv.png", text: "Substation and high-tension infrastructure, from installation through testing and commissioning." },
