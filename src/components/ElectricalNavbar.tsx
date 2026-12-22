@@ -113,30 +113,30 @@ const ElectricalNavbar: React.FC = () => {
         </div>
 
         {/* RIGHT: Two-row content */}
-        <div className="flex-1 min-w-0 flex flex-col">
+        <div className="flex-1 min-w-0 flex flex-col xl:grid xl:grid-cols-[auto_1fr] xl:grid-rows-2">
           {/* TOP ROW: Company Logos & Certifications */}
-          <div className="px-2 md:px-0 py-0.5 flex flex-col-reverse md:flex-row justify-between items-end md:items-center border-b border-gray-100/50 gap-2 md:gap-0">
+          <div className="px-2 md:px-0 py-0.5 flex flex-col-reverse md:flex-row justify-between items-end md:items-center border-b border-gray-100/50 gap-2 md:gap-0 xl:contents">
             {/* Left: Additional Company Logos */}
-            <div className="flex items-center gap-1.5 md:gap-3">
+            <div className="flex items-center gap-1.5 md:gap-4 xl:gap-8 xl:row-span-2 xl:col-start-1 xl:pr-8">
               <Link to="/" className="flex items-center">
-                <div className="h-7 md:h-11 flex items-center justify-center">
+                <div className="h-7 md:h-14 xl:h-[6.5rem] flex items-center justify-center">
                   <img src="/logo-sai-infra.png" alt="SAI BALAJI Infra (India) Private Limited" className="h-full w-auto object-contain" />
                 </div>
               </Link>
               <Link to="/group-companies/mep-llp" className="flex items-center">
-                <div className="h-7 md:h-11 flex items-center justify-center">
+                <div className="h-7 md:h-14 xl:h-[6.5rem] flex items-center justify-center">
                   <img src="/MLP.jpeg" alt="SAI BALAJI MEP LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>
               <Link to="/group-companies/power-control-llp" className="flex items-center">
-                <div className="h-7 md:h-11 flex items-center justify-center">
+                <div className="h-7 md:h-14 xl:h-[6.5rem] flex items-center justify-center">
                   <img src="/LLP.jpeg" alt="SAI BALAJI Power Control LLP" className="h-full w-auto object-contain" />
                 </div>
               </Link>
             </div>
 
             {/* Right: Certifications & Mobile Toggle */}
-            <div className="flex items-center gap-1 md:gap-3 xl:gap-6">
+            <div className="flex items-center gap-1 md:gap-3 xl:gap-6 xl:col-start-2 xl:row-start-1 xl:justify-end">
               <div className="flex items-center gap-1.5 md:gap-3 px-1.5 py-1 md:px-3 md:py-0.5 bg-secondary/5 rounded-lg border border-secondary/10 hover:bg-secondary/10 transition-colors cursor-default group">
                 <div className="bg-white p-1 md:p-1.5 rounded-full shadow-sm group-hover:scale-110 transition-transform">
                   <ShieldCheck className="w-4 h-4 md:w-6 md:h-6 text-accent" />
@@ -176,7 +176,7 @@ const ElectricalNavbar: React.FC = () => {
           </div>
 
           {/* BOTTOM ROW: Navigation (Desktop) */}
-          <div className="hidden xl:block border-t border-transparent relative flex-1">
+          <div className="hidden xl:block border-t border-transparent relative flex-1 xl:col-start-2 xl:row-start-2">
             <div className="w-full px-2 xl:px-4 2xl:px-10 relative h-full">
               {/* Electric Flow Effects (Full Width of Container) */}
               <div className="absolute inset-0 pointer-events-none z-10">
@@ -205,7 +205,7 @@ const ElectricalNavbar: React.FC = () => {
               </div>
 
               {/* Nav Items Container */}
-              <div className="flex w-full items-stretch justify-start py-1 relative z-20">
+              <div className="flex w-full items-stretch justify-end py-1 relative z-20">
                 {navItems.map((item) => {
                   const active = isActive(item.path);
 
