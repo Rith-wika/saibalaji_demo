@@ -17,6 +17,8 @@ interface ProjectItem {
   title: string;
   location?: string;
   image?: string;
+  imagePosition?: string;
+  imageFit?: string;
   category?: string;
   type?: string;
   contractType?: string;
@@ -140,11 +142,21 @@ const Projects = () => {
       <TiltCard className="rounded-lg">
       <Card className="group overflow-hidden hover:shadow-large transition-smooth border-border/50 h-full flex flex-col">
         <div className="relative h-64 overflow-hidden">
-          <img
-            src={project.image}
-            alt={project.title}
-            className="w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700"
-          />
+          {project.image && project.imageFit === "fill" ? (
+            // Stretched so the whole picture fills the card
+            <img src={project.image} alt={project.title} className="w-full h-full object-fill" />
+          ) : project.image ? (
+            <img
+              src={project.image}
+              alt={project.title}
+              style={{ objectPosition: project.imagePosition }}
+              className="w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700"
+            />
+          ) : (
+            <div className="w-full h-full flex items-center justify-center bg-muted text-muted-foreground text-sm">
+              Photo coming soon
+            </div>
+          )}
         </div>
         <CardHeader>
           <CardTitle className="text-xl font-bold group-hover:text-accent transition-smooth">
